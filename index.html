@@ -32,6 +32,9 @@
     h3 { font-size: clamp(1.25rem, 3vw, 1.55rem); }
     p { margin: .55rem 0 0; }
     .intro p { max-width: 42rem; font-size: 1.12rem; color: var(--muted); }
+    .featured { margin: 0 0 1.75rem; }
+    .featured h2 { font-size: 1.4rem; }
+    .featured ul { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; list-style: none; padding: 0; margin: .45rem 0 0; }
     .contents { background: var(--paper); border: 1px solid var(--rule); padding: clamp(1rem, 5vw, 2.1rem); }
     ol, .appendix ul { list-style: none; padding: 0; margin: .75rem 0 0; }
     .contents-feature { padding-left: 1rem; }
@@ -75,6 +78,15 @@
       <h1>A Professional History</h1>
       <p>Brandon Andersen’s DJ work, event productions, businesses, and community projects in Washington’s Tri-Cities.</p>
     </header>
+    <nav class="featured" aria-label="Featured chapters">
+      <h2>Start here</h2>
+      <ul>
+        <li><a href="projects/metropolis.html">Metropolis</a></li>
+        <li><a href="projects/cauldron.html">Cauldron</a></li>
+        <li><a href="projects/interstellar.html">Interstellar</a></li>
+      </ul>
+    </nav>
+
     <nav class="contents" id="contents" aria-labelledby="contents-title">
       <h2 id="contents-title">Table of Contents</h2>
       <ol>
@@ -120,7 +132,8 @@
           <p class="entry-date">August 5, 2011</p>
           <div>
             <h3>Metropolis</h3>
-            <p>A flyer advertises “BounceHouse Presents: Metropolis” at Club Metropoly in Pasco. The flyer records how the event was promoted.</p>
+            <p>A flyer advertises “BounceHouse Presents: Metropolis” at Club Metropoly in Pasco. The flyer and YouTube teasers record how the event was promoted.</p>
+            <p class="entry-links"><a href="projects/metropolis.html">See the flyer and original teasers</a></p>
           </div>
         </li>
       </ol>
