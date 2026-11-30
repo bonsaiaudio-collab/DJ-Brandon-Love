@@ -65,6 +65,11 @@ figcaption { margin-top: .55rem; color: var(--muted); font-size: .9rem; }
 .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 .video-grid iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--rule); }
 @media (max-width: 38rem) { .video-grid { grid-template-columns: 1fr; } }
+
+    .reading-nav { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .6rem 1rem; align-items: start; width: 100%; padding-block: .85rem; font-size: .9rem; }
+    .reading-nav > :last-child { text-align: right; }
+    .reading-nav a { overflow-wrap: anywhere; }
+    @media (max-width: 26rem) { .reading-nav { gap: .55rem; } }
 </style>
 </head>
 <body>
@@ -100,6 +105,12 @@ figcaption { margin-top: .55rem; color: var(--muted); font-size: .9rem; }
     </div>
   </section>
 </main>
-<footer class="page footer"><a href="../index.html#early-years">Back to the early years</a><a href="cauldron.html">Cauldron chapter</a></footer>
+<footer class="page footer">
+<nav class="reading-nav" aria-label="Reading order">
+  <a rel="prev" href="../index.html#early-years">← 2009–2011 · Early years</a>
+  <a href="../index.html#contents">Contents</a>
+  <a rel="next" href="bonsai-audio.html">2014 · Building Bonsai Audio →</a>
+</nav>
+</footer>
 </body>
 </html>

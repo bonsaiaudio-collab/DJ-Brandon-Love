@@ -37,10 +37,10 @@
     .featured ul { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; list-style: none; padding: 0; margin: .45rem 0 0; }
     .contents { background: var(--paper); border: 1px solid var(--rule); padding: clamp(1rem, 5vw, 2.1rem); }
     ol, .appendix ul { list-style: none; padding: 0; margin: .75rem 0 0; }
-    .contents-feature { padding-left: 1rem; }
     .contents li + li { border-top: 1px solid var(--rule); }
-    .contents li a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem 1rem; padding-block: .75rem; text-decoration: none; }
-    .contents li a:hover span:first-child { text-decoration: underline; }
+    .contents li a { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); gap: .4rem .75rem; padding-block: .75rem; text-decoration: none; }
+    .contents .contents-appendix a { display: block; }
+    .contents li a:hover span:last-child { text-decoration: underline; }
     .contents-date, .entry-date { color: var(--muted); font-variant-numeric: tabular-nums; }
     .contents-date { font-size: .875rem; }
     .chapter { padding-block: 2.75rem 1.75rem; scroll-margin-top: 1rem; }
@@ -61,6 +61,11 @@
       .page { width: calc(100% - 2rem); }
       .entry { grid-template-columns: 1fr; }
     }
+
+    .reading-nav { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .6rem 1rem; align-items: start; width: 100%; padding-block: .85rem; font-size: .9rem; }
+    .reading-nav > :last-child { text-align: right; }
+    .reading-nav a { overflow-wrap: anywhere; }
+    @media (max-width: 26rem) { .reading-nav { gap: .55rem; } }
   </style>
 </head>
 <body>
@@ -91,19 +96,14 @@
     <nav class="contents" id="contents" aria-labelledby="contents-title">
       <h2 id="contents-title">Table of Contents</h2>
       <ol>
-        <li><a href="#early-years"><span>Early AV work and DJ aliases</span><span class="contents-date">2009–2011</span></a></li>
-        <li><a href="#bonsai-audio"><span>Building Bonsai Audio</span><span class="contents-date">2014–2018</span></a></li>
-        <li><a href="#bonsai-events"><span>Bonsai Events and other projects</span><span class="contents-date">2018–2019</span></a></li>
-        <li class="contents-feature"><a href="projects/cauldron.html"><span>Cauldron: An EDM Spectacle</span><span class="contents-date">October 2018</span></a></li>
-        <li class="contents-feature"><a href="projects/interstellar.html"><span>Interstellar: An EDM Odyssey</span><span class="contents-date">April 2019</span></a></li>
-        <li class="contents-feature"><a href="projects/kinda-spicy.html"><span>Kinda Spicy</span></a></li>
-        <li><a href="#mytri2030"><span>Publishing, business, and civic work</span><span class="contents-date">2020–2021</span></a></li>
-        <li><a href="#return-to-local-events"><span>Kinda Spicy shows and Rollarena</span><span class="contents-date">2022–2024</span></a></li>
-        <li><a href="#dj-brandon-love"><span>DJ Brandon Love and Soft Agenda</span><span class="contents-date">2024–2026</span></a></li>
-        <li class="contents-feature"><a href="#khaki-ball"><span>Navy Chief Khaki Ball</span><span class="contents-date">September 2026</span></a></li>
-        <li class="contents-feature"><a href="#soft-agenda"><span>Soft Agenda debut</span><span class="contents-date">November 2026</span></a></li>
-        <li><a href="#dates-pending"><span>Undated writing</span></a></li>
-        <li><a href="#sources"><span>Sources &amp; research notes</span></a></li>
+        <li><a href="#early-years"><span class="contents-date">2009–2011</span><span>Early AV work and DJ aliases</span></a></li>
+        <li><a href="#bonsai-audio"><span class="contents-date">2014–2018</span><span>Building Bonsai Audio</span></a></li>
+        <li><a href="#bonsai-events"><span class="contents-date">2018–2019</span><span>Bonsai Events and other projects</span></a></li>
+        <li><a href="#mytri2030"><span class="contents-date">2020–2021</span><span>Community projects and civic work</span></a></li>
+        <li><a href="#return-to-local-events"><span class="contents-date">2022–2024</span><span>Kinda Spicy shows and Rollarena</span></a></li>
+        <li><a href="#dj-brandon-love"><span class="contents-date">2024–2026</span><span>DJ Brandon Love and Soft Agenda</span></a></li>
+        <li class="contents-appendix"><a href="#dates-pending">Undated writing</a></li>
+        <li class="contents-appendix"><a href="#sources">Sources &amp; research notes</a></li>
       </ol>
     </nav>
 
@@ -138,7 +138,11 @@
           </div>
         </li>
       </ol>
-      <a class="back" href="#contents">↑ Contents</a>
+      <nav class="reading-nav" aria-label="Reading order">
+  <span aria-hidden="true"></span>
+  <a href="#contents">Contents</a>
+  <a rel="next" href="#bonsai-audio">2014–2018 · Building Bonsai Audio →</a>
+</nav>
     </section>
 
     <section class="chapter" id="bonsai-audio" aria-labelledby="bonsai-audio-title">
@@ -187,7 +191,11 @@
           </div>
         </li>
       </ol>
-      <a class="back" href="#contents">↑ Contents</a>
+      <nav class="reading-nav" aria-label="Reading order">
+  <a rel="prev" href="#early-years">← 2009–2011 · Early AV work and DJ aliases</a>
+  <a href="#contents">Contents</a>
+  <a rel="next" href="#bonsai-events">2018–2019 · Bonsai Events and other projects →</a>
+</nav>
     </section>
 
     <section class="chapter" id="bonsai-events" aria-labelledby="bonsai-events-title">
@@ -287,7 +295,11 @@
         <p class="entry-links"><a href="projects/kinda-spicy.html">Kinda Spicy artist history and mixes</a> · <a href="projects/interstellar.html">Interstellar poster</a></p>
       </aside>
       <p><a href="projects/bonsai-events-2019.html">2019 production records</a></p>
-      <a class="back" href="#contents">↑ Contents</a>
+      <nav class="reading-nav" aria-label="Reading order">
+  <a rel="prev" href="#bonsai-audio">← 2014–2018 · Building Bonsai Audio</a>
+  <a href="#contents">Contents</a>
+  <a rel="next" href="#mytri2030">2020–2021 · Community projects and civic work →</a>
+</nav>
     </section>
 
     <section class="chapter" id="mytri2030" aria-labelledby="mytri2030-title">
@@ -337,7 +349,11 @@
           </div>
         </li>
       </ol>
-      <a class="back" href="#contents">↑ Contents</a>
+      <nav class="reading-nav" aria-label="Reading order">
+  <a rel="prev" href="#bonsai-events">← 2018–2019 · Bonsai Events and other projects</a>
+  <a href="#contents">Contents</a>
+  <a rel="next" href="#return-to-local-events">2022–2024 · Kinda Spicy shows and Rollarena →</a>
+</nav>
     </section>
 
     <section class="chapter" id="return-to-local-events" aria-labelledby="return-to-local-events-title">
@@ -376,7 +392,11 @@
           </div>
         </li>
       </ol>
-      <a class="back" href="#contents">↑ Contents</a>
+      <nav class="reading-nav" aria-label="Reading order">
+  <a rel="prev" href="#mytri2030">← 2020–2021 · Community projects and civic work</a>
+  <a href="#contents">Contents</a>
+  <a rel="next" href="#dj-brandon-love">2024–2026 · DJ Brandon Love and Soft Agenda →</a>
+</nav>
     </section>
 
     <section class="chapter" id="dj-brandon-love" aria-labelledby="dj-brandon-love-title">
@@ -413,7 +433,11 @@
           </div>
         </li>
       </ol>
-      <a class="back" href="#contents">↑ Contents</a>
+      <nav class="reading-nav" aria-label="Reading order">
+  <a rel="prev" href="#return-to-local-events">← 2022–2024 · Kinda Spicy shows and Rollarena</a>
+  <a href="#contents">Contents</a>
+  <span aria-hidden="true"></span>
+</nav>
     </section>
     </div>
 
