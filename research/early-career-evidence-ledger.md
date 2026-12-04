@@ -27,8 +27,8 @@ Updated: 2026-11-10. This is a **research working document**, not a verified bio
 **What flyer establishes:** Event was advertised with those details; flyer alone does not prove attendance, ticket sales, each performer's actual appearance, or that the event was held. User personally recalls it as an event that took place; record as firsthand testimony pending independent evidence.
 
 **Contemporaneous digital traces:**
-- “Metropolis Promo Video” YouTube: https://www.youtube.com/watch?v=Q3Te0k_RX6I — an August 7, 2011 YouTube comment notification was found in historical Gmail (mailbox djbouncehouse@gmail.com). Gmail source: https://mail.google.com/mail/u/?authuser=djbouncehouse%40gmail.com#all/131a216feffe3815
-- “Metropolis Storyline #1” YouTube: https://www.youtube.com/watch?v=4fCxZgyKiGk — March 24, 2012 copyright notification in Gmail; source: https://mail.google.com/mail/u/?authuser=djbouncehouse%40gmail.com#all/136466363b12dcdd
+- “Metropolis Promo Video” YouTube: https://www.youtube.com/watch?v=Q3Te0k_RX6I — an August 7, 2011 YouTube comment notification was found in historical Gmail (mailbox djbouncehouse@gmail.com). Gmail source: private mailbox archive
+- “Metropolis Storyline #1” YouTube: https://www.youtube.com/watch?v=4fCxZgyKiGk — March 24, 2012 copyright notification in Gmail; source: private mailbox archive
 - Original @djbouncehouse YouTube channel screenshot provided by user showed additional Metropolis-related uploads; availability of videos today unverified.
 
 ## Additional contemporaneous career leads

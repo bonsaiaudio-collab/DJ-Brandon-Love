@@ -42,3 +42,7 @@ p { margin: .55rem 0 0; }
 .editorial { max-width: 42rem; }
 .editorial section { margin-bottom: 2rem; }
 .editorial li + li { margin-top: .4rem; }
+
+.release-tracks { margin-top: 1.25rem; }
+.release-tracks summary { color: var(--gold); cursor: pointer; }
+.release-tracks summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }

@@ -27,7 +27,7 @@ The newly accessible mailbox search returned **72 sent messages total** (22 befo
 - **Mar 28, 2023** — Sent `18725b718635aa79` subject **“Space Dust Party”**, attachment referenced, body only “attached.”
 - **Mar 30, 2023** — Sent `1873142fca358809` subject **“KINDA SPICY AFTER PARTY”**, attachment referenced, body only “ATTACHED.”
 - **May 23, 2023** — Sent `18847f5e4445ce5a` subject **“Photos from House Music Party DJ Clout and Nathan Ray Ortega”**, empty plain-text body; identify any actual photo attachments before crediting specific performers or photographers.
-- **Mar 2, 2024** — Sent `18dffc1bcdcfcd9e` subject **“Now Ur Fukt”**, contains a [private SoundCloud share link](https://soundcloud.com/kindaspicy/now-ur-fukt/s-Jxp5JoUkKxE). This establishes sharing of a private track link, **not** public release. Avoid exposing private/unlisted track URLs on public pages without artist approval.
+- **Mar 2, 2024** — Sent `18dffc1bcdcfcd9e` subject **“Now Ur Fukt”**, contains a private SoundCloud share link. This establishes sharing of a private track link, **not** public release. Avoid exposing private/unlisted track URLs on public pages without artist approval.
 
 ### Next research targets
 Retrieve original 2019 EP release metadata; inspect 2023 flyer/photo attachments and reply threads; verify actual The Sponges venue appearances; construct a track-by-track discography distinguishing private drafts, submissions and public releases.
