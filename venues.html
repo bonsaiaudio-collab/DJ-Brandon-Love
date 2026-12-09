@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A location index of Brandon Andersen’s DJ work, bookings, and event productions.">
+  <title>DJ Venues | Brandon Andersen</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101714;
+      --paper: #17211b;
+      --ink: #f3eadd;
+      --muted: #c8c9bb;
+      --gold: #e1c796;
+      --rule: #4b5043;
+      --serif: Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    a { color: var(--gold); text-underline-offset: .22em; }
+    a:hover { color: var(--ink); }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .page { width: min(54rem, calc(100% - 3rem)); margin-inline: auto; }
+    .top, .footer { display: flex; flex-wrap: wrap; gap: .65rem 1.4rem; justify-content: space-between; padding-block: 1rem; }
+    .top { border-bottom: 1px solid var(--rule); }
+    .top nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+    .intro { padding-block: clamp(2.5rem, 8vw, 5rem) 2rem; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.14; margin: 0; }
+    h1 { font-size: clamp(2.55rem, 8vw, 5.5rem); }
+    h2 { font-size: clamp(1.85rem, 5vw, 3.1rem); }
+    h3 { font-size: clamp(1.25rem, 3vw, 1.55rem); }
+    p { margin: .55rem 0 0; }
+    .intro p { max-width: 42rem; font-size: 1.12rem; color: var(--muted); }
+    .featured { margin: 0 0 1.75rem; }
+    .featured h2 { font-size: 1.4rem; }
+    .featured ul { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; list-style: none; padding: 0; margin: .45rem 0 0; }
+    .contents { background: var(--paper); border: 1px solid var(--rule); padding: clamp(1rem, 5vw, 2.1rem); }
+    ol, .appendix ul { list-style: none; padding: 0; margin: .75rem 0 0; }
+    .contents li + li { border-top: 1px solid var(--rule); }
+    .contents li a { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); gap: .4rem .75rem; padding-block: .75rem; text-decoration: none; }
+    .contents .contents-appendix a { display: block; }
+    .contents li a:hover span:last-child { text-decoration: underline; }
+    .contents-date, .entry-date { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .contents-date { font-size: .875rem; }
+    .chapter { padding-block: 2.75rem 1.75rem; scroll-margin-top: 1rem; }
+    .chapter + .chapter, .appendix, .footer { border-top: 1px solid var(--rule); }
+    .chapter-years { color: var(--gold); margin: 0 0 .25rem; }
+    .entry { display: grid; grid-template-columns: 8.75rem minmax(0, 1fr); gap: .2rem 1rem; padding-block: .9rem; }
+    .entry + .entry { border-top: 1px solid var(--rule); }
+    .entry-date { margin: 0; font-size: .9rem; }
+    .archive-flyer { max-width: 19rem; margin: .9rem 0; }
+    .archive-flyer img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+    .archive-flyer figcaption { margin-top: .35rem; color: var(--muted); font-size: .85rem; }
+    .entry-links, .back { font-size: .9rem; }
+    .back { display: inline-block; margin-top: .5rem; }
+    .appendix { padding-block: 2rem; }
+    .appendix li + li { margin-top: .5rem; }
+    .footer { color: var(--muted); }
+    @media (max-width: 38rem) {
+      .page { width: calc(100% - 2rem); }
+      .entry { grid-template-columns: 1fr; }
+    }
+
+    .reading-nav { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .6rem 1rem; align-items: start; width: 100%; padding-block: .85rem; font-size: .9rem; }
+    .reading-nav > :last-child { text-align: right; }
+    .reading-nav a { overflow-wrap: anywhere; }
+    @media (max-width: 26rem) { .reading-nav { gap: .55rem; } }
+  
+    .venues { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .75rem; }
+    .venues li { padding: 1rem; background: var(--paper); border: 1px solid var(--rule); overflow-wrap: anywhere; }
+    .venues h3 { font-size: 1.3rem; }
+    .venues p { color: var(--muted); font-size: .95rem; margin-top: .35rem; }
+  </style>
+</head>
+<body>
+  <header class="top page"><a href="index.html">Brandon Andersen</a><a href="research/engagement-index.html">Engagement index</a></header>
+  <main class="page">
+    <header class="intro">
+      <h1>DJ venue index</h1>
+      <p>A working list of venues tied to Brandon Andersen’s DJ sets, business bookings, and event production. The role appears with each venue. “Brandon Andersen” marks appearances where the DJ billing is still to be matched.</p>
+      <p>DJ names and projects include DJ Brandon A, DJ Brandon Love, DJ BounceHouse, Boogie Maximus, Kinda Spicy, and Soft Agenda. Business and production associations include Mixed Media Services, Bonsai Audio, and Bonsai Events.</p>
+    </header>
+    <section class="chapter">
+      <h2>Tri-Cities and nearby</h2>
+      <ul class="venues">
+        <li><h3>Bella Fiori Gardens</h3><p>Kennewick, WA</p><p>DJ Brandon Love · Bonsai Audio · Wedding DJ work and earlier Bonsai Audio booking</p></li>
+        <li><h3>Blank Slate</h3><p>Benton City, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+        <li><h3>Broken Antler Winery</h3><p>West Richland, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+        <li><h3>Club Metropoly</h3><p>Pasco, WA</p><p>DJ BounceHouse · Metropolis lineup and event promotion</p></li>
+        <li><h3>Holiday Inn on the River</h3><p>Richland, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+        <li><h3>Knights of Columbus</h3><p>Richland, WA</p><p>Bonsai Audio · School graduation DJ booking</p></li>
+        <li><h3>Lions Gate Chapel</h3><p>Kennewick, WA</p><p>Bonsai Audio · Wedding DJ bookings and venue partnership</p></li>
+        <li><h3>McKinley Springs</h3><p>Prosser, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+        <li><h3>Moose Lodge</h3><p>Pasco, WA</p><p>DJ Brandon Love · Wedding reception DJ and MC</p></li>
+        <li><h3>PowerUp Arcade</h3><p>Tri-Cities, WA</p><p>Kinda Spicy · DJ Brandon Love · Electronic music events and Halloween DJ set</p></li>
+        <li><h3>Promise Gardens</h3><p>Pasco, WA</p><p>DJ Brandon Love · Wedding DJ bookings</p></li>
+        <li><h3>REACH Museum</h3><p>Richland, WA</p><p>Bonsai Audio · Wedding booking with DJ and photo booth</p></li>
+        <li><h3>Red Lion Columbia Center</h3><p>Kennewick, WA</p><p>Bonsai Audio · Toastmasters event planning record</p></li>
+        <li><h3>Red Lion Richland</h3><p>Richland, WA</p><p>Bonsai Audio · Wedding DJ</p></li>
+        <li><h3>Rollarena</h3><p>Richland, WA</p><p>Brandon Andersen · Adult skate night host and anniversary guest DJ</p></li>
+        <li><h3>Shilo Inn</h3><p>Richland, WA</p><p>Bonsai Events · Cauldron production</p></li>
+        <li><h3>Soi 705</h3><p>Richland, WA</p><p>Soft Agenda · Original house music DJ set</p></li>
+        <li><h3>Tagaris Winery</h3><p>Richland, WA</p><p>DJ Brandon Love · Autumn Social DJ</p></li>
+        <li><h3>Terra Blanca Winery</h3><p>Benton City, WA</p><p>Bonsai Audio · Wedding DJ work</p></li>
+        <li><h3>The Red Room Lounge</h3><p>Tri-Cities, WA</p><p>Kinda Spicy · Electronic music show listing</p></li>
+        <li><h3>The Willow</h3><p>Pasco, WA</p><p>DJ Brandon Love · Wedding DJ booking</p></li>
+        <li><h3>Uptown Theatre</h3><p>Richland, WA</p><p>Kinda Spicy · Bonsai Events · Live DJ sets and electronic music productions</p></li>
+        <li><h3>Vision Venue</h3><p>Kennewick, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+      </ul>
+    </section>
+    <section class="chapter">
+      <h2>Elsewhere in Washington</h2>
+      <ul class="venues">
+        <li><h3>Carlton Farms</h3><p>Lake Stevens, WA</p><p>DJ Brandon Love · Wedding DJ booking</p></li>
+        <li><h3>Emerald Queen Casino</h3><p>Tacoma, WA</p><p>DJ Brandon Love · Navy Chief Khaki Ball DJ and AV</p></li>
+        <li><h3>Finch Arboretum</h3><p>Spokane, WA</p><p>DJ Brandon Love · Wedding DJ booking</p></li>
+        <li><h3>Genesis Farm &amp; Garden</h3><p>Enumclaw, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+        <li><h3>Green River College</h3><p>Auburn, WA</p><p>DJ Brandon Love · Wedding DJ booking</p></li>
+        <li><h3>Terra Valley Farms</h3><p>Monroe, WA</p><p>DJ Brandon Love · Wedding DJ</p></li>
+        <li><h3>The Gorge Amphitheatre</h3><p>George, WA</p><p>Brandon Andersen · Paradiso 2019 silent disco</p></li>
+        <li><h3>WaMu Theater</h3><p>Seattle, WA</p><p>Brandon Andersen · Resolution silent disco</p></li>
+        <li><h3>Wine Valley Golf Club</h3><p>Walla Walla, WA</p><p>DJ Brandon Love · Wedding DJ booking</p></li>
+      </ul>
+    </section>
+    <section class="chapter">
+      <h2>Oregon</h2>
+      <ul class="venues">
+        <li><h3>Scholls Valley Lodge</h3><p>Hillsboro area, OR</p><p>DJ Brandon Love · Wedding DJ</p></li>
+      </ul>
+    </section>
+    <section class="chapter">
+      <h2>Private wedding locations</h2>
+      <ul class="venues">
+        <li><h3>Private locations</h3><p>Kennewick, Kirkland, Pasco and Prosser, WA</p><p>DJ Brandon Love · Weddings at homes and family properties</p></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
