@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-10",
+  "entries": [
+    {
+      "id": "2026-12-10-proof-of-life-archive-release",
+      "date": "2026-12-10",
+      "title": "Proof of Life archive and essay released",
+      "category": "AI research",
+      "role": "Project direction and human review",
+      "summary": "Published the first structured version of the creative-career archive and independent case study, followed by a searchable evidence index, city-level map, digital museum and creative identity directory.",
+      "status": "documented",
+      "source_url": "https://github.com/bonsaiaudio-collab/DJ-Brandon-Love/pull/4",
+      "source_label": "Public repository change",
+      "reviewed_on": "2026-12-10"
+    }
+  ]
+}
