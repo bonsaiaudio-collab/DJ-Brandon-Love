@@ -1210,14 +1210,23 @@
       "title": "The Pub",
       "date_label": null,
       "location": "Kennewick, WA",
-      "status": "archive_reported",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "status": "supported",
+      "statement": "Nine dated invoices cover November–December 2023 DJ engagements; individual completion varies.",
       "identity_ids": [
         "identity-dj-brandon-a",
         "identity-dj-brandon-love"
       ],
       "evidence_ids": [
-        "evidence-venue-the-pub"
+        "evidence-venue-the-pub",
+        "evidence-engagement-2023-11-10-the-pub",
+        "evidence-engagement-2023-11-17-the-pub",
+        "evidence-engagement-2023-11-22-the-pub",
+        "evidence-engagement-2023-11-24-the-pub",
+        "evidence-engagement-2023-12-01-the-pub",
+        "evidence-engagement-2023-12-08-the-pub",
+        "evidence-engagement-2023-12-15-the-pub",
+        "evidence-engagement-2023-12-22-the-pub",
+        "evidence-engagement-2023-12-29-the-pub"
       ],
       "source_path": "venues.html#the-pub",
       "visibility": "public"
@@ -1937,14 +1946,16 @@
       "title": "Columbia Gardens Wine and Artisan Village",
       "date_label": null,
       "location": "Kennewick, WA",
-      "status": "mixed",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "status": "supported",
+      "statement": "2023 Monarch Festival association; Outlook adds dated Drink Pink (May 10) and Summer Saturdays Night Market (June 8), 2024, supported by client correspondence and post-event invoices.",
       "identity_ids": [
         "identity-dj-brandon-a",
         "identity-heat-entertainment"
       ],
       "evidence_ids": [
-        "evidence-venue-columbia-gardens-wine-and-artisan-village"
+        "evidence-venue-columbia-gardens-wine-and-artisan-village",
+        "evidence-engagement-2024-05-10-drink-pink",
+        "evidence-engagement-2024-06-08-summer-saturdays"
       ],
       "source_path": "venues.html#venue-columbia-gardens-wine-and-artisan-village",
       "visibility": "public"
@@ -2006,13 +2017,15 @@
       "title": "Delta High School",
       "date_label": null,
       "location": "City open",
-      "status": "mixed",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "status": "supported",
+      "statement": "November 4, 2023 homecoming confirmed by school correspondence; May 11, 2024 prom booked at At Michele’s. School affiliation is not the physical homecoming venue.",
       "identity_ids": [
         "identity-dj-brandon-a"
       ],
       "evidence_ids": [
-        "evidence-venue-delta-high-school"
+        "evidence-venue-delta-high-school",
+        "evidence-engagement-2023-11-04-delta-homecoming",
+        "evidence-engagement-2024-05-11-delta-prom"
       ],
       "source_path": "venues.html#venue-delta-high-school",
       "visibility": "public"
@@ -2038,11 +2051,15 @@
       "title": "The Juice Box",
       "date_label": null,
       "location": "Tri-Cities, WA · Exact location open",
-      "status": "recollection",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
-      "identity_ids": [],
+      "status": "supported",
+      "statement": "June 4 and June 11, 2024 karaoke invoices; payment acknowledgment establishes series-level activity, not completion of every date.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
       "evidence_ids": [
-        "evidence-venue-the-juice-box"
+        "evidence-venue-the-juice-box",
+        "evidence-engagement-2024-06-04-juice-box-karaoke",
+        "evidence-engagement-2024-06-11-juice-box-karaoke"
       ],
       "source_path": "venues.html#the-juice-box",
       "visibility": "public"
@@ -2241,11 +2258,14 @@
       "title": "School homecoming",
       "date_label": null,
       "location": null,
-      "status": "archive_reported",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
-      "identity_ids": [],
+      "status": "supported",
+      "statement": "November 4, 2023 homecoming now identified as Delta High School. Venue not confirmed; same engagement, not an additional event.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
       "evidence_ids": [
-        "evidence-venue-school-homecoming"
+        "evidence-venue-school-homecoming",
+        "evidence-engagement-2023-11-04-delta-homecoming"
       ],
       "source_path": "venues.html#venue-school-homecoming",
       "visibility": "public"
@@ -3454,6 +3474,431 @@
         "evidence-venue-riverwalk-estates"
       ],
       "source_path": "venues.html#venue-riverwalk-estates",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-11-04-delta-homecoming",
+      "kind": "engagement",
+      "title": "Delta High School homecoming",
+      "date_label": "2023-11-04",
+      "location": null,
+      "status": "supported",
+      "statement": "DJ service corroborated by a school representative’s post-event thank-you and payment-processing correspondence. Physical event venue unresolved.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-11-04-delta-homecoming"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-11-04-delta-homecoming",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-11-10-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-11-10",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Dated DJ invoice sent after scheduled service; this supports the engagement but is not independent proof of a live set.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-11-10-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-11-10-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-11-17-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-11-17",
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "Dated DJ invoice issued on or before the engagement; completion not independently established.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-11-17-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-11-17-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-11-22-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-11-22",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Dated DJ invoice sent after scheduled service; this supports the engagement but is not independent proof of a live set.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-11-22-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-11-22-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-11-24-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-11-24",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Dated DJ invoice sent after scheduled service; this supports the engagement but is not independent proof of a live set.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-11-24-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-11-24-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-12-01-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-12-01",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Dated DJ invoice sent after scheduled service; this supports the engagement but is not independent proof of a live set.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-12-01-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-12-01-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-12-08-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-12-08",
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "Dated DJ invoice issued on or before the engagement; completion not independently established.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-12-08-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-12-08-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-12-15-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-12-15",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Dated DJ invoice sent after scheduled service; this supports the engagement but is not independent proof of a live set.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-12-15-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-12-15-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-12-22-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-12-22",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Dated DJ invoice sent after scheduled service; this supports the engagement but is not independent proof of a live set.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-12-22-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-12-22-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-12-29-the-pub",
+      "kind": "engagement",
+      "title": "The Pub — DJ engagement",
+      "date_label": "2023-12-29",
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "Dated DJ invoice issued on or before the engagement; completion not independently established.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-12-29-the-pub"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-12-29-the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-12-16-amazon-holiday-party",
+      "kind": "engagement",
+      "title": "Amazon company holiday party",
+      "date_label": "2023-12-16",
+      "location": null,
+      "status": "booking",
+      "statement": "DJ booking supported by dated invoice and pre-event payment confirmation. Separate from the January 2020 Amazon party; venue is unresolved and completion not independently established.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-12-16-amazon-holiday-party"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-12-16-amazon-holiday-party",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-january-2024-private-birthday-contract",
+      "kind": "engagement",
+      "title": "Private 40th birthday — contracted entertainment",
+      "date_label": "January 2024",
+      "location": null,
+      "status": "booking",
+      "statement": "A signed contract and custom trivia planning establish the engagement; event date and completion remain unresolved.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-january-2024-private-birthday-contract"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-january-2024-private-birthday-contract",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-05-04-clover-island-5k",
+      "kind": "engagement",
+      "title": "Clover Island 5K",
+      "date_label": "2024-05-04",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Port of Kennewick DJ engagement supported by a dated invoice and post-event acknowledgment from the client.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-04-clover-island-5k"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-05-04-clover-island-5k",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-05-10-drink-pink",
+      "kind": "engagement",
+      "title": "Drink Pink — Columbia Gardens",
+      "date_label": "2024-05-10",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "DJ engagement at Columbia Gardens Wine and Artisan Village; the client reviewed the post-event invoice and confirmed the location.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-10-drink-pink"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-05-10-drink-pink",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-05-11-delta-prom",
+      "kind": "engagement",
+      "title": "Delta High School prom — At Michele’s",
+      "date_label": "2024-05-11",
+      "location": null,
+      "status": "booking",
+      "statement": "DJ booking supported by an advance invoice identifying At Michele’s as the venue, and school correspondence. Separate post-event confirmation not established.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-11-delta-prom"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-05-11-delta-prom",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-05-15-cbc-wellness-fair",
+      "kind": "engagement",
+      "title": "Columbia Basin College Wellness Fair",
+      "date_label": "2024-05-15",
+      "location": "Pasco, WA",
+      "status": "booking",
+      "statement": "DJ engagement scheduled by the college, with vendor paperwork submitted. Completion not independently established.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-15-cbc-wellness-fair"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-05-15-cbc-wellness-fair",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-06-04-juice-box-karaoke",
+      "kind": "engagement",
+      "title": "Juice Box karaoke",
+      "date_label": "2024-06-04",
+      "location": null,
+      "status": "supported",
+      "statement": "Dated karaoke service invoice sent June 11 with another invoice; subsequent correspondence acknowledges a payment, but does not identify which individual engagement was paid.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-06-04-juice-box-karaoke"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-06-04-juice-box-karaoke",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-06-08-summer-saturdays",
+      "kind": "engagement",
+      "title": "Summer Saturdays Night Market",
+      "date_label": "2024-06-08",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Port of Kennewick event at Columbia Gardens; client confirmed booking and venue, and a dated invoice was submitted afterward.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-06-08-summer-saturdays"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-06-08-summer-saturdays",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-06-11-juice-box-karaoke",
+      "kind": "engagement",
+      "title": "Juice Box karaoke",
+      "date_label": "2024-06-11",
+      "location": null,
+      "status": "booking",
+      "statement": "Dated karaoke service invoice sent on the event date; a later payment acknowledgment covers the series but does not establish completion of this particular date.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-06-11-juice-box-karaoke"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-06-11-juice-box-karaoke",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-06-15-private-wedding",
+      "kind": "engagement",
+      "title": "Private wedding reception",
+      "date_label": "2024-06-15",
+      "location": null,
+      "status": "booking",
+      "statement": "Wedding DJ booking supported by contract attachment metadata and pre-event invoice payment confirmations. No claim of completion or private client identifiers.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-06-15-private-wedding"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-06-15-private-wedding",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-06-22-richland-players",
+      "kind": "engagement",
+      "title": "Richland Players — The DJ Lifestyle",
+      "date_label": "2024-06-22",
+      "location": "Richland, WA",
+      "status": "booking",
+      "statement": "Scheduled speaker for the RP Perspectives fundraiser lecture series; presentation topic and program billing confirmed in correspondence. Delivery not yet verified.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-06-22-richland-players"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-06-22-richland-players",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-april-july-2024-music-bingo-development",
+      "kind": "engagement",
+      "title": "Music bingo game development",
+      "date_label": "April–July 2024",
+      "location": null,
+      "status": "documented",
+      "statement": "Prepared multiple themed music bingo games and printable card sets, including country, Latin and rock themes. Evidence of content development; does not establish hosting each game.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-april-july-2024-music-bingo-development"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-april-july-2024-music-bingo-development",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-clover-island-5k",
+      "kind": "venue_association",
+      "title": "Clover Island",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "DJ Brandon A · May 4, 2024 Port of Kennewick 5K; invoice and post-event client acknowledgment.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-04-clover-island-5k"
+      ],
+      "source_path": "venues.html#venue-clover-island-5k",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-at-micheles",
+      "kind": "venue_or_event_lead",
+      "title": "At Michele’s",
+      "date_label": null,
+      "location": null,
+      "status": "booking",
+      "statement": "DJ Brandon A · May 11, 2024 Delta High School prom venue per advance invoice; completion not independently verified.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-11-delta-prom"
+      ],
+      "source_path": "venues.html#venue-at-micheles",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-cbc-wellness-fair",
+      "kind": "venue_association",
+      "title": "Columbia Basin College",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "booking",
+      "statement": "DJ Brandon A · May 15, 2024 Wellness Fair booking, vendor correspondence; completion not independently verified.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-05-15-cbc-wellness-fair"
+      ],
+      "source_path": "venues.html#venue-cbc-wellness-fair",
       "visibility": "public"
     }
   ],
@@ -4974,6 +5419,182 @@
       "review_status": "reported_pending_original_inspection",
       "discovered_by": "Muse",
       "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-engagement-2023-11-04-delta-homecoming",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-11-04-delta-homecoming",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook correspondence, Nov 5–6 and Dec 13, 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-11-10-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-11-10-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-11-17-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-11-17-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-11-22-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-11-22-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-11-24-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-11-24-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-12-01-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-12-01-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-12-08-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-12-08-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-12-15-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-12-15-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-12-22-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-12-22-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-12-29-the-pub",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-12-29-the-pub",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook dated invoice correspondence, November–December 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-12-16-amazon-holiday-party",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2023-12-16-amazon-holiday-party",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook booking correspondence Nov 29–30 and payment confirmation Dec 11, 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-january-2024-private-birthday-contract",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-january-2024-private-birthday-contract",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook signed-contract attachment metadata Jan 2 and planning correspondence Jan 16–20, 2024. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-05-04-clover-island-5k",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-05-04-clover-island-5k",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook correspondence May 7–8, 2024; invoice attachment dated May 4. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-05-10-drink-pink",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-05-10-drink-pink",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook correspondence May 13, 2024; dated invoice attachment. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-05-11-delta-prom",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-05-11-delta-prom",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook advance invoice Apr 23, 2024; prior school correspondence Nov 2023. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-05-15-cbc-wellness-fair",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-05-15-cbc-wellness-fair",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook college correspondence May 4–15, 2024. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-06-04-juice-box-karaoke",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-06-04-juice-box-karaoke",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook invoice attachment metadata, June 11, and follow-up July 3, 2024. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-06-08-summer-saturdays",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-06-08-summer-saturdays",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook correspondence May 13–20 and June 12, 2024; dated invoice attachment. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-06-11-juice-box-karaoke",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-06-11-juice-box-karaoke",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook invoice attachment metadata, June 11, and follow-up July 3, 2024. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-06-15-private-wedding",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-06-15-private-wedding",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook contract message May 16 and payment confirmations May 22 and June 14, 2024. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-06-22-richland-players",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-2024-06-22-richland-players",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook organizer correspondence May 22–28, 2024. Original private records withheld."
+    },
+    {
+      "id": "evidence-engagement-april-july-2024-music-bingo-development",
+      "kind": "private_correspondence_summary",
+      "source_path": "research/historical-engagements.html#engagement-april-july-2024-music-bingo-development",
+      "review_status": "message_and_or_attachment_metadata_reviewed",
+      "discovered_by": "ChatGPT / Outlook",
+      "note": "Outlook print and game-material messages Apr 28–July 8, 2024. Original private records withheld."
     }
   ],
   "limitations": "Initial migration of public archive summaries, not an independently audited inventory. Venue associations can describe bookings, billing, recollections, productions or multiple events. Private original records are withheld. No invented confidence percentages. Dated engagement records and venue associations may overlap. Second-pass entries cite Muse-reported source summaries and are not independently audited; private source details withheld."
