@@ -118,7 +118,9 @@
         "evidence-metropolis-flyer",
         "evidence-metropolis-teaser"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
       "source_path": "index.html#entry-metropolis",
       "visibility": "public"
     },
@@ -132,7 +134,9 @@
       "evidence_ids": [
         "evidence-entry-bouncehouse-remixes"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
       "source_path": "index.html#bouncehouse-remixes",
       "visibility": "public"
     },
@@ -162,7 +166,9 @@
       "evidence_ids": [
         "evidence-entry-weddings-school-dances-and-a-car-show"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
       "source_path": "index.html#entry-weddings-school-dances-and-a-car-show",
       "visibility": "public"
     },
@@ -176,7 +182,9 @@
       "evidence_ids": [
         "evidence-entry-local-engagements-and-business-coverage"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
       "source_path": "index.html#entry-local-engagements-and-business-coverage",
       "visibility": "public"
     },
@@ -207,7 +215,10 @@
       "evidence_ids": [
         "evidence-entry-radioactive-at-the-uptown-theatre"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events",
+        "identity-kinda-spicy"
+      ],
       "source_path": "index.html#entry-radioactive-at-the-uptown-theatre",
       "visibility": "public"
     },
@@ -221,7 +232,9 @@
       "evidence_ids": [
         "evidence-entry-cauldron"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
       "source_path": "index.html#entry-cauldron",
       "visibility": "public"
     },
@@ -235,7 +248,9 @@
       "evidence_ids": [
         "evidence-entry-crystallize"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
       "source_path": "index.html#entry-crystallize",
       "visibility": "public"
     },
@@ -249,7 +264,9 @@
       "evidence_ids": [
         "evidence-entry-working-with-local-event-collaborators"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
       "source_path": "index.html#entry-working-with-local-event-collaborators",
       "visibility": "public"
     },
@@ -263,7 +280,9 @@
       "evidence_ids": [
         "evidence-entry-entombed-an-edm-revenge"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
       "source_path": "index.html#entry-entombed-an-edm-revenge",
       "visibility": "public"
     },
@@ -278,7 +297,10 @@
         "evidence-entry-interstellar-an-edm-odyssey",
         "evidence-interstellar-project"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events",
+        "identity-kinda-spicy"
+      ],
       "source_path": "index.html#entry-interstellar-an-edm-odyssey",
       "visibility": "public"
     },
@@ -292,7 +314,9 @@
       "evidence_ids": [
         "evidence-entry-nukid"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
       "source_path": "index.html#entry-nukid",
       "visibility": "public"
     },
@@ -320,7 +344,9 @@
       "evidence_ids": [
         "evidence-entry-ignition"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
       "source_path": "index.html#entry-ignition",
       "visibility": "public"
     },
@@ -334,7 +360,9 @@
       "evidence_ids": [
         "evidence-entry-extinction"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
       "source_path": "index.html#entry-extinction",
       "visibility": "public"
     },
@@ -348,7 +376,9 @@
       "evidence_ids": [
         "evidence-entry-special-olympics-washington"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
       "source_path": "index.html#entry-special-olympics-washington",
       "visibility": "public"
     },
@@ -469,7 +499,9 @@
       "evidence_ids": [
         "evidence-entry-thursday-nights-at-rollarena"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
       "source_path": "index.html#entry-thursday-nights-at-rollarena",
       "visibility": "public"
     },
@@ -498,7 +530,9 @@
       "evidence_ids": [
         "evidence-entry-moody-night-market"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
       "source_path": "index.html#entry-moody-night-market",
       "visibility": "public"
     },
@@ -512,7 +546,9 @@
       "evidence_ids": [
         "evidence-entry-navy-chief-khaki-ball"
       ],
-      "identity_ids": [],
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
       "source_path": "index.html#khaki-ball",
       "visibility": "public"
     },
