@@ -676,8 +676,8 @@
       "title": "HAPO Center",
       "date_label": null,
       "location": "Pasco, WA",
-      "status": "recollection",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "status": "booking",
+      "statement": "Bonsai Audio · Back to School bash, September 3, 2021, supported by same-day timeline post. Amazon party was a separate event; its venue remains unknown.",
       "identity_ids": [],
       "evidence_ids": [
         "evidence-venue-hapo-center"
@@ -1038,7 +1038,7 @@
       "date_label": null,
       "location": "Kennewick, WA",
       "status": "recollection",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "statement": "Earlier audiovisual staff work was a separate role. Costco party service is reported, but the venue was not established; do not attribute that event to this site.",
       "identity_ids": [
         "identity-bonsai-audio"
       ],
@@ -1342,11 +1342,11 @@
     {
       "id": "venue-the-gorge-amphitheatre",
       "kind": "venue_association",
-      "title": "The Gorge Amphitheatre",
+      "title": "The Gorge Amphitheatre area — Paradiso campground",
       "date_label": null,
       "location": "George, WA",
-      "status": "archive_reported",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "status": "supported",
+      "statement": "Kinda Spicy / Bonsai Events · June 2019 campground silent disco channel work; do not infer main-stage performance.",
       "identity_ids": [],
       "evidence_ids": [
         "evidence-venue-the-gorge-amphitheatre"
@@ -1696,9 +1696,9 @@
       "kind": "venue_or_event_lead",
       "title": "St. Joseph’s School",
       "date_label": null,
-      "location": "City open",
+      "location": "Kennewick, WA",
       "status": "mixed",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "statement": "Bonsai Audio · October 2014 school dance supported by after-post; January 2015 dance booking; 2018 event service booking. Exact event sites not established.",
       "identity_ids": [
         "identity-bonsai-audio"
       ],
@@ -2356,11 +2356,11 @@
     {
       "id": "venue-children-s-museum-fundraiser",
       "kind": "venue_or_event_lead",
-      "title": "Children’s museum fundraiser",
+      "title": "Mid-Columbia Children’s Museum fundraiser",
       "date_label": null,
-      "location": null,
-      "status": "archive_reported",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "location": "Richland, WA",
+      "status": "supported",
+      "statement": "DJ Brandon Love · 2024 setup and 2025 reported DJ performance; two separate years, event location not independently checked.",
       "identity_ids": [
         "identity-dj-brandon-love"
       ],
@@ -2403,6 +2403,1057 @@
         "evidence-venue-the-insiders-club"
       ],
       "source_path": "venues.html#venue-the-insiders-club",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2012-03-24-pullman-birthday-party",
+      "kind": "engagement",
+      "title": "Pullman birthday party",
+      "date_label": "2012-03-24",
+      "location": "Pullman, WA",
+      "status": "booking",
+      "statement": "Same-day travel to a birthday DJ engagement; completion and venue not established.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2012-03-24-pullman-birthday-party"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2012-03-24-pullman-birthday-party",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2012-12-01-portland-backup-party-dj-set",
+      "kind": "engagement",
+      "title": "Portland backup-party DJ set",
+      "date_label": "2012-12-01",
+      "location": "Portland, OR",
+      "status": "supported",
+      "statement": "Original rave was cancelled; contemporaneous after-event correspondence reports a DJ set at a backup party. Do not count the cancelled rave itself.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2012-12-01-portland-backup-party-dj-set"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2012-12-01-portland-backup-party-dj-set",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2014-10-31-st-joseph-s-school-dance",
+      "kind": "engagement",
+      "title": "St. Joseph’s school dance",
+      "date_label": "2014-10-31",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "DJ performance supported by a next-day post and booking-day equipment discussion; school affiliation reported, exact event site not independently established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2014-10-31-st-joseph-s-school-dance"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2014-10-31-st-joseph-s-school-dance",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2015-01-16-st-joseph-s-school-dance",
+      "kind": "engagement",
+      "title": "St. Joseph’s school dance",
+      "date_label": "2015-01-16",
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "Booked DJ service; completion not independently established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2015-01-16-st-joseph-s-school-dance"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2015-01-16-st-joseph-s-school-dance",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2015-02-14-valentine-s-benefit-dance-at-st-philip-neri",
+      "kind": "engagement",
+      "title": "Valentine’s benefit dance at St. Philip Neri",
+      "date_label": "2015-02-14",
+      "location": "Portland, OR",
+      "status": "promoted",
+      "statement": "Billed to provide music at the benefit dance; performance not separately confirmed.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-engagement-2015-02-14-valentine-s-benefit-dance-at-st-philip-neri"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2015-02-14-valentine-s-benefit-dance-at-st-philip-neri",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2015-06-07-bridges-benefit-block-party",
+      "kind": "engagement",
+      "title": "Bridges Benefit Block Party",
+      "date_label": "2015-06-07",
+      "location": "Portland, OR",
+      "status": "supported",
+      "statement": "DJ performance during a benefit for homeless teens, supported by contemporaneous post evidence.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-engagement-2015-06-07-bridges-benefit-block-party"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2015-06-07-bridges-benefit-block-party",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2015-09-27-wedding-at-coeur-d-alene-resort",
+      "kind": "engagement",
+      "title": "Wedding at Coeur d’Alene Resort",
+      "date_label": "2015-09-27",
+      "location": "Coeur d'Alene, ID",
+      "status": "supported",
+      "statement": "Personally provided ceremony and reception DJ service, supported by booking correspondence, travel messages and contemporaneous destination-wedding posts. Private client information withheld.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2015-09-27-wedding-at-coeur-d-alene-resort"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2015-09-27-wedding-at-coeur-d-alene-resort",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2017-12-12-power-connections-holiday-party-frichette-winery",
+      "kind": "engagement",
+      "title": "Power Connections holiday party — Frichette Winery",
+      "date_label": "2017-12-12",
+      "location": null,
+      "status": "supported",
+      "statement": "DJ work supported by contemporaneous video post. Winery named in report; event city not stated.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2017-12-12-power-connections-holiday-party-frichette-winery"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2017-12-12-power-connections-holiday-party-frichette-winery",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2017-12-19-fuse-member-holiday-party",
+      "kind": "engagement",
+      "title": "Fuse member holiday party",
+      "date_label": "2017-12-19",
+      "location": null,
+      "status": "mixed",
+      "statement": "Business listed for DJ and photo booth; individual service delivery and staffing not separately established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2017-12-19-fuse-member-holiday-party"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2017-12-19-fuse-member-holiday-party",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2017-12-31-paper-street-brewing-new-year-s-eve",
+      "kind": "engagement",
+      "title": "Paper Street Brewing New Year's Eve",
+      "date_label": "2017-12-31",
+      "location": null,
+      "status": "promoted",
+      "statement": "Organized/billed party with light show and photo booth; completion not established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2017-12-31-paper-street-brewing-new-year-s-eve"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2017-12-31-paper-street-brewing-new-year-s-eve",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-01-30-the-local-grand-opening-photo-booth",
+      "kind": "engagement",
+      "title": "The Local grand-opening photo booth",
+      "date_label": "2018-01-30",
+      "location": null,
+      "status": "promoted",
+      "statement": "Bonsai photo booth service promoted for grand opening; personal staffing not established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-01-30-the-local-grand-opening-photo-booth"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-01-30-the-local-grand-opening-photo-booth",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-04-06-somethin-to-do-paper-street-alehouse",
+      "kind": "engagement",
+      "title": "Somethin’ To Do — Paper Street Alehouse",
+      "date_label": "2018-04-06",
+      "location": null,
+      "status": "promoted",
+      "statement": "Proposed/advertised recurring original-music Fridays; organized and booked bands according to prior records, not proof that every scheduled show occurred.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-04-06-somethin-to-do-paper-street-alehouse"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-04-06-somethin-to-do-paper-street-alehouse",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-04-21-kennewick-high-school-prom",
+      "kind": "engagement",
+      "title": "Kennewick High School prom",
+      "date_label": "2018-04-21",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Personally DJed, supported by a contemporaneous post. Prom venue itself not established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-04-21-kennewick-high-school-prom"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-04-21-kennewick-high-school-prom",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-06-07-rawlings-flooring-america-showroom-opening",
+      "kind": "engagement",
+      "title": "Rawlings Flooring America showroom opening",
+      "date_label": "2018-06-07",
+      "location": null,
+      "status": "booking",
+      "statement": "DJ work scheduled for grand opening; same-day booking post, no separate completion evidence.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-06-07-rawlings-flooring-america-showroom-opening"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-06-07-rawlings-flooring-america-showroom-opening",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-06-07-middle-school-graduation-party",
+      "kind": "engagement",
+      "title": "Middle school graduation party",
+      "date_label": "2018-06-07",
+      "location": null,
+      "status": "booking",
+      "statement": "Business booked another DJ; not Brandon’s personal performance.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-06-07-middle-school-graduation-party"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-06-07-middle-school-graduation-party",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-06-08-west-coast-auto-dealers-promotional-dj-appearance",
+      "kind": "engagement",
+      "title": "West Coast Auto Dealers promotional DJ appearance",
+      "date_label": "2018-06-08",
+      "location": null,
+      "status": "booking",
+      "statement": "DJ booking announced; completion and site unconfirmed.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-06-08-west-coast-auto-dealers-promotional-dj-appearance"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-06-08-west-coast-auto-dealers-promotional-dj-appearance",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2018-10-26-zombie-prom-vi-at-emerald-of-siam",
+      "kind": "engagement",
+      "title": "Zombie Prom VI at Emerald of Siam",
+      "date_label": "2018-10-26",
+      "location": "Richland, WA",
+      "status": "promoted",
+      "statement": "Billed for a back-to-back set and photo booth promotion; completion not independently established.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2018-10-26-zombie-prom-vi-at-emerald-of-siam"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2018-10-26-zombie-prom-vi-at-emerald-of-siam",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-01-26-27-family-expo-photo-booth-at-trac",
+      "kind": "engagement",
+      "title": "Family Expo photo booth at TRAC",
+      "date_label": "2019-01-26/27",
+      "location": "Pasco, WA",
+      "status": "supported",
+      "statement": "Provided a photo booth for an exhibitor, not the entire expo; cleanup post supports service activity.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-01-26-27-family-expo-photo-booth-at-trac"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-01-26-27-family-expo-photo-booth-at-trac",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-03-02-silent-disco-for-a-cause",
+      "kind": "engagement",
+      "title": "Silent Disco for a Cause",
+      "date_label": "2019-03-02",
+      "location": null,
+      "status": "mixed",
+      "statement": "Organized/recruited DJs for the fundraiser; Muse reports before-and-after correspondence supporting a personal set. Venue and city remain unresolved; do not conflate the later edition.",
+      "identity_ids": [
+        "identity-bonsai-events",
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-03-02-silent-disco-for-a-cause"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-03-02-silent-disco-for-a-cause",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-04-27-kennewick-high-school-prom",
+      "kind": "engagement",
+      "title": "Kennewick High School prom",
+      "date_label": "2019-04-27",
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "Return-year DJ performance supported by a contemporaneous video post. Prom venue itself not established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-04-27-kennewick-high-school-prom"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-04-27-kennewick-high-school-prom",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-05-04-05-mom-and-baby-expo-photo-booth",
+      "kind": "engagement",
+      "title": "Mom and Baby Expo photo booth",
+      "date_label": "2019-05-04/05",
+      "location": null,
+      "status": "supported",
+      "statement": "Photo booth service supported by same-day and next-day posts; venue and personal staffing not fully established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-05-04-05-mom-and-baby-expo-photo-booth"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-05-04-05-mom-and-baby-expo-photo-booth",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-06-02-spokane-house-music-dj-set",
+      "kind": "engagement",
+      "title": "Spokane house-music DJ set",
+      "date_label": "2019-06-02",
+      "location": "Spokane, WA",
+      "status": "supported",
+      "statement": "Personal DJ performance supported by a next-day post; event and venue name unresolved.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-06-02-spokane-house-music-dj-set"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-06-02-spokane-house-music-dj-set",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-06-14-16-paradiso-campground-silent-disco",
+      "kind": "engagement",
+      "title": "Paradiso campground silent disco",
+      "date_label": "2019-06-14/16",
+      "location": "George, WA",
+      "status": "supported",
+      "statement": "Campground silent disco channel takeover and back-to-back billed set; event and contemporaneous access correspondence support performance, not a main-stage appearance.",
+      "identity_ids": [
+        "identity-kinda-spicy",
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-06-14-16-paradiso-campground-silent-disco"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-06-14-16-paradiso-campground-silent-disco",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-07-05-glow-fest-northwest",
+      "kind": "engagement",
+      "title": "Glow Fest Northwest",
+      "date_label": "2019-07-05",
+      "location": "Ford, WA",
+      "status": "promoted",
+      "statement": "Billed DJ slot; contemporaneous message references the slot but execution is not separately established.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-07-05-glow-fest-northwest"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-07-05-glow-fest-northwest",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-07-13-u4ic-edm-forest-festival",
+      "kind": "engagement",
+      "title": "U4IC EDM Forest Festival",
+      "date_label": "2019-07-13",
+      "location": null,
+      "status": "supported",
+      "statement": "Personal DJ set supported by same-day and subsequent self-report; outdoor site south of Seattle, exact town not established.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-07-13-u4ic-edm-forest-festival"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-07-13-u4ic-edm-forest-festival",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-08-01-vip-sunset-sessions-at-3-eyed-fish-rooftop",
+      "kind": "engagement",
+      "title": "VIP Sunset Sessions at 3 Eyed Fish rooftop",
+      "date_label": "2019-08-01",
+      "location": "Richland, WA",
+      "status": "promoted",
+      "statement": "Organized/billed rooftop show with guest acts; Brandon's own performance not established.",
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-08-01-vip-sunset-sessions-at-3-eyed-fish-rooftop"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-08-01-vip-sunset-sessions-at-3-eyed-fish-rooftop",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2019-12-31-resolution-nye-silent-disco-at-wamu-theater",
+      "kind": "engagement",
+      "title": "Resolution NYE silent disco at WaMu Theater",
+      "date_label": "2019-12-31",
+      "location": "Seattle, WA",
+      "status": "supported",
+      "statement": "Personal silent disco channel work supported by booking and subsequent recollection; not a main-stage billing claim.",
+      "identity_ids": [
+        "identity-kinda-spicy",
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2019-12-31-resolution-nye-silent-disco-at-wamu-theater"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2019-12-31-resolution-nye-silent-disco-at-wamu-theater",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2020-01-04-house-therapy-vol-02-the-big-dipper",
+      "kind": "engagement",
+      "title": "House Therapy Vol. 02 — The Big Dipper",
+      "date_label": "2020-01-04",
+      "location": "Spokane, WA",
+      "status": "promoted",
+      "statement": "Billed DJ set, not independently confirmed as completed.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2020-01-04-house-therapy-vol-02-the-big-dipper"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2020-01-04-house-therapy-vol-02-the-big-dipper",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2020-01-31-amazon-company-party",
+      "kind": "engagement",
+      "title": "Amazon company party",
+      "date_label": "2020-01-31",
+      "location": null,
+      "status": "supported",
+      "statement": "Personally DJed, supported by after-event post and contemporaneous messages. Venue and city are unknown; no HAPO Center attribution.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2020-01-31-amazon-company-party"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2020-01-31-amazon-company-party",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2020-02-08-house-therapy-vol-03-the-big-dipper",
+      "kind": "engagement",
+      "title": "House Therapy Vol. 03 — The Big Dipper",
+      "date_label": "2020-02-08",
+      "location": "Spokane, WA",
+      "status": "promoted",
+      "statement": "Billed association; personal performance not separately confirmed.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2020-02-08-house-therapy-vol-03-the-big-dipper"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2020-02-08-house-therapy-vol-03-the-big-dipper",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2020-02-21-heart-beatz-4-silent-disco",
+      "kind": "engagement",
+      "title": "Heart Beatz 4 silent disco",
+      "date_label": "2020-02-21",
+      "location": "Seattle, WA",
+      "status": "booking",
+      "statement": "Booked DJ service; venue and separate completion evidence unresolved.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2020-02-21-heart-beatz-4-silent-disco"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2020-02-21-heart-beatz-4-silent-disco",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2020-12-assisted-living-silent-disco-service",
+      "kind": "engagement",
+      "title": "Assisted-living silent disco service",
+      "date_label": "2020-12",
+      "location": null,
+      "status": "supported",
+      "statement": "Contemporaneous message reports successful headphone/event service and pickup. Personal DJ performance or rental-only role unresolved; facility withheld.",
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2020-12-assisted-living-silent-disco-service"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2020-12-assisted-living-silent-disco-service",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2021-09-03-hapo-community-credit-union-back-to-school-bash",
+      "kind": "engagement",
+      "title": "HAPO Community Credit Union Back to School bash",
+      "date_label": "2021-09-03",
+      "location": "Pasco, WA",
+      "status": "booking",
+      "statement": "Same-day post supports DJ service at HAPO Center; this is not the Amazon company party. Separate post-event confirmation not established.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2021-09-03-hapo-community-credit-union-back-to-school-bash"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2021-09-03-hapo-community-credit-union-back-to-school-bash",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2021-09-10-books-and-vines-fundraiser",
+      "kind": "engagement",
+      "title": "Books and Vines fundraiser",
+      "date_label": "2021-09-10",
+      "location": null,
+      "status": "booking",
+      "statement": "Sound and music engagement, repeat vendor relationship reported; completion not independently confirmed.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2021-09-10-books-and-vines-fundraiser"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2021-09-10-books-and-vines-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2021-11-safe-harbor-my-friends-place-fundraiser",
+      "kind": "engagement",
+      "title": "Safe Harbor / My Friends Place fundraiser",
+      "date_label": "2021-11",
+      "location": null,
+      "status": "supported",
+      "statement": "Contemporaneous first-person statement reports DJ performance; exact venue and day unresolved. Separate from 2019 AV inquiry.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2021-11-safe-harbor-my-friends-place-fundraiser"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2021-11-safe-harbor-my-friends-place-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2021-10-30-powerup-halloween-bash",
+      "kind": "engagement",
+      "title": "PowerUp Halloween Bash",
+      "date_label": "2021-10-30",
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "Same-day post and event listing support booked DJ set; no separate after-report.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2021-10-30-powerup-halloween-bash"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2021-10-30-powerup-halloween-bash",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2022-09-09-books-and-vines-fundraiser",
+      "kind": "engagement",
+      "title": "Books and Vines fundraiser",
+      "date_label": "2022-09-09",
+      "location": null,
+      "status": "booking",
+      "statement": "Listed repeat-vendor booking; performance remains unverified.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2022-09-09-books-and-vines-fundraiser"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2022-09-09-books-and-vines-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2022-10-29-powerup-halloween-house-night",
+      "kind": "engagement",
+      "title": "PowerUp Halloween house night",
+      "date_label": "2022-10-29",
+      "location": "Kennewick, WA",
+      "status": "promoted",
+      "statement": "Organized/promoted house night; own set time and completion not established.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2022-10-29-powerup-halloween-house-night"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2022-10-29-powerup-halloween-house-night",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2022-11-05-yakima-fill-in-dj-set",
+      "kind": "engagement",
+      "title": "Yakima fill-in DJ set",
+      "date_label": "2022-11-05",
+      "location": "Yakima, WA",
+      "status": "supported",
+      "statement": "Personal fill-in performance supported by contemporaneous before-and-after self-reports; venue unknown.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2022-11-05-yakima-fill-in-dj-set"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2022-11-05-yakima-fill-in-dj-set",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2022-12-31-powerup-new-year-s-eve",
+      "kind": "engagement",
+      "title": "PowerUp New Year's Eve",
+      "date_label": "2022-12-31",
+      "location": "Kennewick, WA",
+      "status": "promoted",
+      "statement": "Hosted/organized four-DJ lineup announced; no after-report, no assumption of a personal performance.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2022-12-31-powerup-new-year-s-eve"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2022-12-31-powerup-new-year-s-eve",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-01-02-edm-house-valentines-jokers",
+      "kind": "engagement",
+      "title": "EDM House Valentines — Jokers",
+      "date_label": "2023-01/02",
+      "location": "Richland, WA",
+      "status": "promoted",
+      "statement": "Billed as co-host and booked other DJs, not in DJ lineup. Exact event date and occurrence unresolved.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-01-02-edm-house-valentines-jokers"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-01-02-edm-house-valentines-jokers",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-03-23-marshall-s-grand-opening",
+      "kind": "engagement",
+      "title": "Marshall’s grand opening",
+      "date_label": "2023-03-23",
+      "location": "Hermiston, OR",
+      "status": "booking",
+      "statement": "Booked DJ/announcements engagement; contemporaneous intent, no independent post-event evidence.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-03-23-marshall-s-grand-opening"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-03-23-marshall-s-grand-opening",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-08-02-10-heat-specialty-trivia-richland-dugout",
+      "kind": "engagement",
+      "title": "Heat Specialty Trivia — Richland Dugout",
+      "date_label": "August–October 2023",
+      "location": "Richland, WA",
+      "status": "promoted",
+      "statement": "Billed trivia host across dated editions in Aug–Oct; no assumption that every listed edition occurred.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-08-02-10-heat-specialty-trivia-richland-dugout"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-08-02-10-heat-specialty-trivia-richland-dugout",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-09-09-clover-island-yacht-club-function",
+      "kind": "engagement",
+      "title": "Clover Island Yacht Club function",
+      "date_label": "2023-09-09",
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "Same-day DJ and karaoke engagement; separate completion evidence not available.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-09-09-clover-island-yacht-club-function"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-09-09-clover-island-yacht-club-function",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2023-09-10-lazy-river-taphouse-heat-shows",
+      "kind": "engagement",
+      "title": "Lazy River Taphouse Heat shows",
+      "date_label": "2023-09/10",
+      "location": null,
+      "status": "booking",
+      "statement": "Agreement for two shows reported; personal hosting and dates unconfirmed.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2023-09-10-lazy-river-taphouse-heat-shows"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2023-09-10-lazy-river-taphouse-heat-shows",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-04-29-ultimate-music-bingo",
+      "kind": "engagement",
+      "title": "Ultimate Music Bingo",
+      "date_label": "2024-04-29",
+      "location": null,
+      "status": "promoted",
+      "statement": "Billed as host; venue and completion unresolved, not automatically attributed to The Pub.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-04-29-ultimate-music-bingo"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-04-29-ultimate-music-bingo",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-06-29-free-love-festival-the-gnarly-lot",
+      "kind": "engagement",
+      "title": "Free Love Festival — The Gnarly Lot",
+      "date_label": "2024-06-29",
+      "location": "Richland, WA",
+      "status": "promoted",
+      "statement": "Billed music contribution; actual set not independently established.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-06-29-free-love-festival-the-gnarly-lot"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-06-29-free-love-festival-the-gnarly-lot",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2024-10-26-mid-columbia-children-s-museum-fundraiser",
+      "kind": "engagement",
+      "title": "Mid-Columbia Children’s Museum fundraiser",
+      "date_label": "2024-10-26",
+      "location": "Richland, WA",
+      "status": "documented",
+      "statement": "Setup and event contribution documented in correspondence; personal DJ set not separately established.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2024-10-26-mid-columbia-children-s-museum-fundraiser"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2024-10-26-mid-columbia-children-s-museum-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2025-10-mid-columbia-children-s-museum-fundraiser",
+      "kind": "engagement",
+      "title": "Mid-Columbia Children’s Museum fundraiser",
+      "date_label": "2025-10",
+      "location": "Richland, WA",
+      "status": "supported",
+      "statement": "Personal performance reported in contemporaneous post-event correspondence, distinct from 2024 setup.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2025-10-mid-columbia-children-s-museum-fundraiser"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2025-10-mid-columbia-children-s-museum-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "engagement-2026-08-riverwalk-estates-karaoke",
+      "kind": "engagement",
+      "title": "Riverwalk Estates karaoke",
+      "date_label": "2026-08",
+      "location": null,
+      "status": "supported",
+      "statement": "Karaoke hosting supported by posted reel; exact day and city unresolved.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-engagement-2026-08-riverwalk-estates-karaoke"
+      ],
+      "source_path": "research/historical-engagements.html#engagement-2026-08-riverwalk-estates-karaoke",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-coeur-d-alene-resort",
+      "kind": "venue_association",
+      "title": "Coeur d’Alene Resort",
+      "date_label": null,
+      "location": "Coeur d'Alene, ID",
+      "status": "supported",
+      "statement": "2015 wedding DJ ceremony and reception; private client details withheld.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-coeur-d-alene-resort"
+      ],
+      "source_path": "venues.html#venue-coeur-d-alene-resort",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-kennewick-high-school-prom",
+      "kind": "venue_association",
+      "title": "Kennewick High School prom",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "supported",
+      "statement": "2018 and 2019 DJ performances; school affiliation established in reported posts, physical prom venue unresolved.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-kennewick-high-school-prom"
+      ],
+      "source_path": "venues.html#venue-kennewick-high-school-prom",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-frichette-winery",
+      "kind": "venue_or_event_lead",
+      "title": "Frichette Winery",
+      "date_label": null,
+      "location": null,
+      "status": "supported",
+      "statement": "2017 Power Connections holiday party, contemporaneous video post; city not stated in evidence.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-frichette-winery"
+      ],
+      "source_path": "venues.html#venue-frichette-winery",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-trac-family-expo",
+      "kind": "venue_association",
+      "title": "TRAC / Family Expo",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "supported",
+      "statement": "2019 Family Expo photo booth services for an exhibitor, not the full expo.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-trac-family-expo"
+      ],
+      "source_path": "venues.html#venue-trac-family-expo",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-clover-island-yacht-club",
+      "kind": "venue_association",
+      "title": "Clover Island Yacht Club",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "booking",
+      "statement": "September 9, 2023 DJ and karaoke booking; completion not independently checked.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-clover-island-yacht-club"
+      ],
+      "source_path": "venues.html#venue-clover-island-yacht-club",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-st-philip-neri",
+      "kind": "venue_association",
+      "title": "St. Philip Neri",
+      "date_label": null,
+      "location": "Portland, OR",
+      "status": "promoted",
+      "statement": "February 2015 benefit dance billing; completion not independently confirmed.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-st-philip-neri"
+      ],
+      "source_path": "venues.html#venue-st-philip-neri",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-big-dipper",
+      "kind": "venue_association",
+      "title": "The Big Dipper",
+      "date_label": null,
+      "location": "Spokane, WA",
+      "status": "promoted",
+      "statement": "House Therapy Vol. 02 and Vol. 03 listed in 2020; completion not independently confirmed.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-big-dipper"
+      ],
+      "source_path": "venues.html#venue-the-big-dipper",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-3-eyed-fish-rooftop",
+      "kind": "venue_association",
+      "title": "3 Eyed Fish rooftop",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "promoted",
+      "statement": "VIP Sunset Sessions rooftop show August 2019; organizer/billing, not personal DJ set.",
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-venue-3-eyed-fish-rooftop"
+      ],
+      "source_path": "venues.html#venue-3-eyed-fish-rooftop",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-marshall-s",
+      "kind": "venue_association",
+      "title": "Marshall’s",
+      "date_label": null,
+      "location": "Hermiston, OR",
+      "status": "booking",
+      "statement": "March 2023 grand-opening DJ booking; separate completion evidence unavailable.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-marshall-s"
+      ],
+      "source_path": "venues.html#venue-marshall-s",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-paper-street-brewing-alehouse",
+      "kind": "venue_or_event_lead",
+      "title": "Paper Street Brewing / Alehouse",
+      "date_label": null,
+      "location": null,
+      "status": "promoted",
+      "statement": "2017 New Year's Eve and 2018 local original-music series; physical site(s) and completion not independently confirmed.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-paper-street-brewing-alehouse"
+      ],
+      "source_path": "venues.html#venue-paper-street-brewing-alehouse",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-lazy-river-taphouse",
+      "kind": "venue_or_event_lead",
+      "title": "Lazy River Taphouse",
+      "date_label": null,
+      "location": null,
+      "status": "booking",
+      "statement": "2023 two-show agreement; personal hosting and exact dates unconfirmed.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-lazy-river-taphouse"
+      ],
+      "source_path": "venues.html#venue-lazy-river-taphouse",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-riverwalk-estates",
+      "kind": "venue_or_event_lead",
+      "title": "Riverwalk Estates",
+      "date_label": null,
+      "location": null,
+      "status": "supported",
+      "statement": "2026 karaoke hosting; city and exact date unresolved.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-riverwalk-estates"
+      ],
+      "source_path": "venues.html#venue-riverwalk-estates",
       "visibility": "public"
     }
   ],
@@ -2670,8 +3721,8 @@
       "id": "evidence-venue-hapo-center",
       "kind": "archive_summary",
       "source_path": "venues.html#venue-hapo-center",
-      "review_status": "imported_existing_public_archive",
-      "note": "Venue association, not a count of completed engagements."
+      "review_status": "muse_reported_pending_original_inspection",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. Corrected from second-pass findings."
     },
     {
       "id": "evidence-venue-holiday-inn-on-the-river",
@@ -2817,8 +3868,8 @@
       "id": "evidence-venue-three-rivers-convention-center",
       "kind": "archive_summary",
       "source_path": "venues.html#venue-three-rivers-convention-center",
-      "review_status": "imported_existing_public_archive",
-      "note": "Venue association, not a count of completed engagements."
+      "review_status": "muse_reported_pending_original_inspection",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. Corrected from second-pass findings."
     },
     {
       "id": "evidence-venue-uptown-theatre",
@@ -2943,8 +3994,8 @@
       "id": "evidence-venue-the-gorge-amphitheatre",
       "kind": "archive_summary",
       "source_path": "venues.html#venue-the-gorge-amphitheatre",
-      "review_status": "imported_existing_public_archive",
-      "note": "Venue association, not a count of completed engagements."
+      "review_status": "muse_reported_pending_original_inspection",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. Corrected from second-pass findings."
     },
     {
       "id": "evidence-venue-wamu-theater",
@@ -3090,8 +4141,8 @@
       "id": "evidence-venue-st-joseph-s-school",
       "kind": "archive_summary",
       "source_path": "venues.html#venue-st-joseph-s-school",
-      "review_status": "imported_existing_public_archive",
-      "note": "Venue association, not a count of completed engagements."
+      "review_status": "muse_reported_pending_original_inspection",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. Corrected from second-pass findings."
     },
     {
       "id": "evidence-venue-sunset-view",
@@ -3363,8 +4414,8 @@
       "id": "evidence-venue-children-s-museum-fundraiser",
       "kind": "archive_summary",
       "source_path": "venues.html#venue-children-s-museum-fundraiser",
-      "review_status": "imported_existing_public_archive",
-      "note": "Venue association, not a count of completed engagements."
+      "review_status": "muse_reported_pending_original_inspection",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. Corrected from second-pass findings."
     },
     {
       "id": "evidence-venue-private-wedding-and-farm-locations",
@@ -3427,7 +4478,503 @@
       "note": "Archive documents an aftermovie and poster; specific roles separately constrained.",
       "review_status": "existing_public_reference",
       "discovered_by": "prior archive research"
+    },
+    {
+      "id": "evidence-engagement-2012-03-24-pullman-birthday-party",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2012-03-24-pullman-birthday-party",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline, Mar 25, 2012 UTC. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2012-12-01-portland-backup-party-dj-set",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2012-12-01-portland-backup-party-dj-set",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger, Dec 2–3, 2012. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2014-10-31-st-joseph-s-school-dance",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2014-10-31-st-joseph-s-school-dance",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook Oct 30–Nov 1, 2014 and Messenger Oct 31. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2015-01-16-st-joseph-s-school-dance",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2015-01-16-st-joseph-s-school-dance",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger, Jan 12, 2015. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2015-02-14-valentine-s-benefit-dance-at-st-philip-neri",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2015-02-14-valentine-s-benefit-dance-at-st-philip-neri",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Earlier mythology and connected event records, as reported by Muse. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2015-06-07-bridges-benefit-block-party",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2015-06-07-bridges-benefit-block-party",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline and earlier mythology, as reported by Muse. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2015-09-27-wedding-at-coeur-d-alene-resort",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2015-09-27-wedding-at-coeur-d-alene-resort",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Jul–Sep 2015; Facebook Sep 27–28, 2015; owner recollection. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2017-12-12-power-connections-holiday-party-frichette-winery",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2017-12-12-power-connections-holiday-party-frichette-winery",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook video, Dec 13, 2017 UTC. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2017-12-19-fuse-member-holiday-party",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2017-12-19-fuse-member-holiday-party",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Earlier mythology and event records, as reported by Muse. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2017-12-31-paper-street-brewing-new-year-s-eve",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2017-12-31-paper-street-brewing-new-year-s-eve",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event listing and earlier mythology. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-01-30-the-local-grand-opening-photo-booth",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-01-30-the-local-grand-opening-photo-booth",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Jan 31, 2018 UTC. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-04-06-somethin-to-do-paper-street-alehouse",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-04-06-somethin-to-do-paper-street-alehouse",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Earlier mythology and Messenger Mar 1, 2018. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-04-21-kennewick-high-school-prom",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-04-21-kennewick-high-school-prom",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Apr 22, 2018 UTC. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-06-07-rawlings-flooring-america-showroom-opening",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-06-07-rawlings-flooring-america-showroom-opening",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Jun 7, 2018. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-06-07-middle-school-graduation-party",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-06-07-middle-school-graduation-party",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Jun 7, 2018. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-06-08-west-coast-auto-dealers-promotional-dj-appearance",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-06-08-west-coast-auto-dealers-promotional-dj-appearance",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Jun 7, 2018. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2018-10-26-zombie-prom-vi-at-emerald-of-siam",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2018-10-26-zombie-prom-vi-at-emerald-of-siam",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event listing and owner post. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-01-26-27-family-expo-photo-booth-at-trac",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-01-26-27-family-expo-photo-booth-at-trac",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Jan 25–27, 2019. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-03-02-silent-disco-for-a-cause",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-03-02-silent-disco-for-a-cause",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Feb–Mar 2019, Facebook event and timeline; Muse second-pass synthesis. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-04-27-kennewick-high-school-prom",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-04-27-kennewick-high-school-prom",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook video Apr 28, 2019 UTC. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-05-04-05-mom-and-baby-expo-photo-booth",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-05-04-05-mom-and-baby-expo-photo-booth",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline May 4–5, 2019. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-06-02-spokane-house-music-dj-set",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-06-02-spokane-house-music-dj-set",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Jun 3, 2019 UTC. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-06-14-16-paradiso-campground-silent-disco",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-06-14-16-paradiso-campground-silent-disco",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event and Messenger Jun 2019. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-07-05-glow-fest-northwest",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-07-05-glow-fest-northwest",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event and Messenger Jun 2019. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-07-13-u4ic-edm-forest-festival",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-07-13-u4ic-edm-forest-festival",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Jul 9–13 and Aug 4, 2019; festival event. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-08-01-vip-sunset-sessions-at-3-eyed-fish-rooftop",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-08-01-vip-sunset-sessions-at-3-eyed-fish-rooftop",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event and Messenger Jun 29, 2019. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2019-12-31-resolution-nye-silent-disco-at-wamu-theater",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2019-12-31-resolution-nye-silent-disco-at-wamu-theater",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Nov–Dec 2019 and Jan 2020. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2020-01-04-house-therapy-vol-02-the-big-dipper",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2020-01-04-house-therapy-vol-02-the-big-dipper",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Event records and Messenger Nov 2019. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2020-01-31-amazon-company-party",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2020-01-31-amazon-company-party",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook Feb 1, 2020 UTC and Messenger Jan–Feb 2020. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2020-02-08-house-therapy-vol-03-the-big-dipper",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2020-02-08-house-therapy-vol-03-the-big-dipper",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Earlier event records, as reported by Muse. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2020-02-21-heart-beatz-4-silent-disco",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2020-02-21-heart-beatz-4-silent-disco",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Feb 2, 2020 and earlier event records. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2020-12-assisted-living-silent-disco-service",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2020-12-assisted-living-silent-disco-service",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Dec 7, 2020. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2021-09-03-hapo-community-credit-union-back-to-school-bash",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2021-09-03-hapo-community-credit-union-back-to-school-bash",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Sep 3, 2021. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2021-09-10-books-and-vines-fundraiser",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2021-09-10-books-and-vines-fundraiser",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Jun–Aug 2021. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2021-11-safe-harbor-my-friends-place-fundraiser",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2021-11-safe-harbor-my-friends-place-fundraiser",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Nov 7, 2021. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2021-10-30-powerup-halloween-bash",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2021-10-30-powerup-halloween-bash",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline and event Oct 2021. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2022-09-09-books-and-vines-fundraiser",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2022-09-09-books-and-vines-fundraiser",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Mar–Apr 2022. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2022-10-29-powerup-halloween-house-night",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2022-10-29-powerup-halloween-house-night",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Oct 29, 2022. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2022-11-05-yakima-fill-in-dj-set",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2022-11-05-yakima-fill-in-dj-set",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Nov 4 and 11, 2022. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2022-12-31-powerup-new-year-s-eve",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2022-12-31-powerup-new-year-s-eve",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook timeline Dec 21 and 30, 2022. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-01-02-edm-house-valentines-jokers",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2023-01-02-edm-house-valentines-jokers",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Public-group announcement Jan 16, 2023, as reported by Muse. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-03-23-marshall-s-grand-opening",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2023-03-23-marshall-s-grand-opening",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Feb–Mar 2023 and Facebook Mar 15. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-08-02-10-heat-specialty-trivia-richland-dugout",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2023-08-02-10-heat-specialty-trivia-richland-dugout",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event listings Aug–Oct 2023. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-09-09-clover-island-yacht-club-function",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2023-09-09-clover-island-yacht-club-function",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Sep 9, 2023. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2023-09-10-lazy-river-taphouse-heat-shows",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2023-09-10-lazy-river-taphouse-heat-shows",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Sep 26 and Oct 10, 2023. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-04-29-ultimate-music-bingo",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2024-04-29-ultimate-music-bingo",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event listing Apr 29, 2024. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-06-29-free-love-festival-the-gnarly-lot",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2024-06-29-free-love-festival-the-gnarly-lot",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook event listing Jun 29, 2024. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2024-10-26-mid-columbia-children-s-museum-fundraiser",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2024-10-26-mid-columbia-children-s-museum-fundraiser",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger May and Oct 26, 2024. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2025-10-mid-columbia-children-s-museum-fundraiser",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2025-10-mid-columbia-children-s-museum-fundraiser",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Messenger Oct 27, 2025. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-engagement-2026-08-riverwalk-estates-karaoke",
+      "kind": "muse_reported_source",
+      "source_path": "research/historical-engagements.html#engagement-2026-08-riverwalk-estates-karaoke",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Facebook reel Aug 27, 2026. Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld."
+    },
+    {
+      "id": "evidence-venue-coeur-d-alene-resort",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-coeur-d-alene-resort",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-kennewick-high-school-prom",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-kennewick-high-school-prom",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-frichette-winery",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-frichette-winery",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-trac-family-expo",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-trac-family-expo",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-clover-island-yacht-club",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-clover-island-yacht-club",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-st-philip-neri",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-st-philip-neri",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-the-big-dipper",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-the-big-dipper",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-3-eyed-fish-rooftop",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-3-eyed-fish-rooftop",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-marshall-s",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-marshall-s",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-paper-street-brewing-alehouse",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-paper-street-brewing-alehouse",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-lazy-river-taphouse",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-lazy-river-taphouse",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
+    },
+    {
+      "id": "evidence-venue-riverwalk-estates",
+      "kind": "muse_reported_source",
+      "source_path": "venues.html#venue-riverwalk-estates",
+      "review_status": "reported_pending_original_inspection",
+      "discovered_by": "Muse",
+      "note": "Muse second-pass report, Dec 10, 2026. Source content not independently retrieved by ChatGPT; private correspondence and personal account details withheld. See dated engagements."
     }
   ],
-  "limitations": "Initial migration of public archive summaries, not an independently audited inventory. Venue associations can describe bookings, billing, recollections, productions or multiple events. Private original records are withheld. No invented confidence percentages."
+  "limitations": "Initial migration of public archive summaries, not an independently audited inventory. Venue associations can describe bookings, billing, recollections, productions or multiple events. Private original records are withheld. No invented confidence percentages. Dated engagement records and venue associations may overlap. Second-pass entries cite Muse-reported source summaries and are not independently audited; private source details withheld."
 }
