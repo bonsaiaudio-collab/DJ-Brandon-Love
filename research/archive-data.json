@@ -1885,8 +1885,8 @@
       "title": "The Dunes",
       "date_label": null,
       "location": "Moses Lake, WA",
-      "status": "archive_reported",
-      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "status": "recollection",
+      "statement": "Performed as DJ at the 2023 popup rave; did not organize the event (owner correction, December 10, 2026).",
       "identity_ids": [
         "identity-kinda-spicy"
       ],
@@ -3167,8 +3167,8 @@
       "id": "evidence-venue-the-dunes",
       "kind": "archive_summary",
       "source_path": "venues.html#venue-the-dunes",
-      "review_status": "imported_existing_public_archive",
-      "note": "Venue association, not a count of completed engagements."
+      "review_status": "owner_corrected_2026-12-10",
+      "note": "Owner correction: DJ performance only, not organizer; original venue association retained."
     },
     {
       "id": "evidence-venue-ricks-eatery",
