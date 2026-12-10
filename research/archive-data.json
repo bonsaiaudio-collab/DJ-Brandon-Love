@@ -1,0 +1,3397 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-10",
+  "person": {
+    "id": "person-brandon-andersen",
+    "name": "Brandon Andersen"
+  },
+  "identities": [
+    {
+      "id": "identity-boogie-maximus",
+      "name": "Boogie Maximus",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-dj-bouncehouse",
+      "name": "DJ BounceHouse",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-mixed-media-services",
+      "name": "Mixed Media Services",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-bonsai-audio",
+      "name": "Bonsai Audio",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-bonsai-events",
+      "name": "Bonsai Events",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-kinda-spicy",
+      "name": "Kinda Spicy",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-dj-brandon-a",
+      "name": "DJ Brandon A",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-dj-brandon-heat",
+      "name": "DJ Brandon Heat",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-heat-entertainment",
+      "name": "Heat Entertainment",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-dj-brandon-love",
+      "name": "DJ Brandon Love",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    },
+    {
+      "id": "identity-soft-agenda",
+      "name": "Soft Agenda",
+      "person_id": "person-brandon-andersen",
+      "evidence_status": "existing_archive_attribution"
+    }
+  ],
+  "claims": [
+    {
+      "id": "entry-three-rivers-convention-center",
+      "kind": "timeline",
+      "title": "Three Rivers Convention Center",
+      "date_label": "2009–2011",
+      "status": "recollection",
+      "statement": "Retrospective résumé lists AV work; dates unverified.",
+      "evidence_ids": [
+        "evidence-entry-three-rivers-convention-center"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-three-rivers-convention-center",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-boogie-maximus-dj-bouncehouse-and-mixed-media-services",
+      "kind": "timeline",
+      "title": "Boogie Maximus, DJ BounceHouse, and Mixed Media Services",
+      "date_label": "2010–2011",
+      "status": "documented",
+      "statement": "Dated records indicate multiple identities in use; precise role and dates vary.",
+      "evidence_ids": [
+        "evidence-entry-boogie-maximus-dj-bouncehouse-and-mixed-media-services"
+      ],
+      "identity_ids": [
+        "identity-boogie-maximus",
+        "identity-dj-bouncehouse",
+        "identity-mixed-media-services"
+      ],
+      "source_path": "index.html#entry-boogie-maximus-dj-bouncehouse-and-mixed-media-services",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-metropolis",
+      "kind": "timeline",
+      "title": "Metropolis",
+      "date_label": "August 5, 2011",
+      "status": "promoted",
+      "statement": "Flyer and teasers document the event promotion; lineup and attendance unverified.",
+      "evidence_ids": [
+        "evidence-entry-metropolis",
+        "evidence-metropolis-flyer",
+        "evidence-metropolis-teaser"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-metropolis",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-bouncehouse-remixes",
+      "kind": "timeline",
+      "title": "BounceHouse remixes",
+      "date_label": "January 2013",
+      "status": "documented",
+      "statement": "Notification documents published BounceHouse remix material.",
+      "evidence_ids": [
+        "evidence-entry-bouncehouse-remixes"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#bouncehouse-remixes",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-bonsai-audio-begins",
+      "kind": "timeline",
+      "title": "Bonsai Audio begins",
+      "date_label": "2014",
+      "status": "recollection",
+      "statement": "2014 founding recalled; no independent founding record.",
+      "evidence_ids": [
+        "evidence-entry-bonsai-audio-begins"
+      ],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "source_path": "index.html#entry-bonsai-audio-begins",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-weddings-school-dances-and-a-car-show",
+      "kind": "timeline",
+      "title": "Weddings, school dances, and a car show",
+      "date_label": "June–July 2017",
+      "status": "reported",
+      "statement": "Customer reviews describe business services, not necessarily Brandon's personal performance.",
+      "evidence_ids": [
+        "evidence-entry-weddings-school-dances-and-a-car-show"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-weddings-school-dances-and-a-car-show",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-local-engagements-and-business-coverage",
+      "kind": "timeline",
+      "title": "Local engagements and business coverage",
+      "date_label": "2017–2018",
+      "status": "mixed",
+      "statement": "Agreements and invoices establish records; individual delivery not inferred.",
+      "evidence_ids": [
+        "evidence-entry-local-engagements-and-business-coverage"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-local-engagements-and-business-coverage",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-the-bonsai-audio-team",
+      "kind": "timeline",
+      "title": "The Bonsai Audio team",
+      "date_label": "2018",
+      "status": "reported",
+      "statement": "2018 press profile documents team and business; not every role independently verified.",
+      "evidence_ids": [
+        "evidence-entry-the-bonsai-audio-team",
+        "evidence-2018-business-profile"
+      ],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "source_path": "index.html#bonsai-audio-team",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-radioactive-at-the-uptown-theatre",
+      "kind": "timeline",
+      "title": "Radioactive at the Uptown Theatre",
+      "date_label": "August 17, 2018",
+      "status": "mixed",
+      "statement": "Assignment sheet establishes planned roles; live recording supports a performance.",
+      "evidence_ids": [
+        "evidence-entry-radioactive-at-the-uptown-theatre"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-radioactive-at-the-uptown-theatre",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-cauldron",
+      "kind": "timeline",
+      "title": "Cauldron",
+      "date_label": "October 2018",
+      "status": "supported",
+      "statement": "Post-show notes support an event; venue and roles subject to source review.",
+      "evidence_ids": [
+        "evidence-entry-cauldron"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-cauldron",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-crystallize",
+      "kind": "timeline",
+      "title": "Crystallize",
+      "date_label": "December 2018",
+      "status": "promoted",
+      "statement": "Promotional artwork and ticketing evidence do not establish completion.",
+      "evidence_ids": [
+        "evidence-entry-crystallize"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-crystallize",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-working-with-local-event-collaborators",
+      "kind": "timeline",
+      "title": "Working with local event collaborators",
+      "date_label": "January 2019",
+      "status": "reported",
+      "statement": "Customer review describes collaboration with the team.",
+      "evidence_ids": [
+        "evidence-entry-working-with-local-event-collaborators"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-working-with-local-event-collaborators",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-entombed-an-edm-revenge",
+      "kind": "timeline",
+      "title": "Entombed: An EDM Revenge",
+      "date_label": "February 2019",
+      "status": "promoted",
+      "statement": "Promotional and ticket records; completion unverified.",
+      "evidence_ids": [
+        "evidence-entry-entombed-an-edm-revenge"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-entombed-an-edm-revenge",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-interstellar-an-edm-odyssey",
+      "kind": "timeline",
+      "title": "Interstellar: An EDM Odyssey",
+      "date_label": "April 2019",
+      "status": "supported",
+      "statement": "Aftermovie supports occurrence; individual performance credits not inferred.",
+      "evidence_ids": [
+        "evidence-entry-interstellar-an-edm-odyssey",
+        "evidence-interstellar-project"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-interstellar-an-edm-odyssey",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-nukid",
+      "kind": "timeline",
+      "title": "Nukid",
+      "date_label": "June 2019",
+      "status": "supported",
+      "statement": "Post-event internal records support event activity; no audited figures.",
+      "evidence_ids": [
+        "evidence-entry-nukid"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-nukid",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-tri-cities-influencer-podcast",
+      "kind": "timeline",
+      "title": "Tri-Cities Influencer Podcast",
+      "date_label": "July 2019",
+      "status": "documented",
+      "statement": "Correspondence documents production coordination.",
+      "evidence_ids": [
+        "evidence-entry-tri-cities-influencer-podcast"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#podcast-production",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-ignition",
+      "kind": "timeline",
+      "title": "Ignition",
+      "date_label": "July 26, 2019",
+      "status": "promoted",
+      "statement": "Production materials and invitation; completion unverified.",
+      "evidence_ids": [
+        "evidence-entry-ignition"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-ignition",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-extinction",
+      "kind": "timeline",
+      "title": "Extinction",
+      "date_label": "September 2019",
+      "status": "cancelled",
+      "statement": "Cancelled according to owner correction; planning records survive.",
+      "evidence_ids": [
+        "evidence-entry-extinction"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-extinction",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-special-olympics-washington",
+      "kind": "timeline",
+      "title": "Special Olympics Washington",
+      "date_label": "December 2019",
+      "status": "reported",
+      "statement": "Customer review describes DJ service.",
+      "evidence_ids": [
+        "evidence-entry-special-olympics-washington"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-special-olympics-washington",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-just-talk-to-jonas",
+      "kind": "timeline",
+      "title": "Just Talk to Jonas",
+      "date_label": "February 2020",
+      "status": "documented",
+      "statement": "Correspondence documents podcast hosting and migration.",
+      "evidence_ids": [
+        "evidence-entry-just-talk-to-jonas"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-just-talk-to-jonas",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-mytri2030-community-calendar",
+      "kind": "timeline",
+      "title": "MyTri2030 Community Calendar",
+      "date_label": "2020–2021",
+      "status": "documented",
+      "statement": "Committee records support involvement; individual outcomes require review.",
+      "evidence_ids": [
+        "evidence-entry-mytri2030-community-calendar"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-mytri2030-community-calendar",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-bonsai-audio-s-pandemic-pivot",
+      "kind": "timeline",
+      "title": "Bonsai Audio’s pandemic pivot",
+      "date_label": "2021",
+      "status": "reported",
+      "statement": "Independent news coverage documents pandemic-era business pivot.",
+      "evidence_ids": [
+        "evidence-entry-bonsai-audio-s-pandemic-pivot",
+        "evidence-2021-business-profile"
+      ],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "source_path": "index.html#entry-bonsai-audio-s-pandemic-pivot",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-bonsai-audio-on-google",
+      "kind": "timeline",
+      "title": "Bonsai Audio on Google",
+      "date_label": "June 2021",
+      "status": "documented",
+      "statement": "Historical review notification records rating at the time.",
+      "evidence_ids": [
+        "evidence-entry-bonsai-audio-on-google"
+      ],
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "source_path": "index.html#entry-bonsai-audio-on-google",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-kennewick-city-council-candidacy",
+      "kind": "timeline",
+      "title": "Kennewick City Council candidacy",
+      "date_label": "2021",
+      "status": "reported",
+      "statement": "Contemporaneous public reporting supports candidacy.",
+      "evidence_ids": [
+        "evidence-entry-kennewick-city-council-candidacy"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-kennewick-city-council-candidacy",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-kinda-spicy-save-me-tonight",
+      "kind": "timeline",
+      "title": "Kinda Spicy: “Save Me Tonight”",
+      "date_label": "December 2022",
+      "status": "documented",
+      "statement": "Dated label pitch documents production activity, not release.",
+      "evidence_ids": [
+        "evidence-entry-kinda-spicy-save-me-tonight"
+      ],
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "source_path": "index.html#entry-kinda-spicy-save-me-tonight",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-kinda-spicy-show-listings",
+      "kind": "timeline",
+      "title": "Kinda Spicy show listings",
+      "date_label": "January–June 2023",
+      "status": "promoted",
+      "statement": "Ticketing listings document scheduled shows; attendance not established.",
+      "evidence_ids": [
+        "evidence-entry-kinda-spicy-show-listings"
+      ],
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "source_path": "index.html#entry-kinda-spicy-show-listings",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-thursday-nights-at-rollarena",
+      "kind": "timeline",
+      "title": "Thursday nights at Rollarena",
+      "date_label": "November–December 2023",
+      "status": "reported",
+      "statement": "Local reporting documents adult-night host role; calendar entries indicate bookings.",
+      "evidence_ids": [
+        "evidence-entry-thursday-nights-at-rollarena"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-thursday-nights-at-rollarena",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-rollarena-s-70th-anniversary-fundraiser",
+      "kind": "timeline",
+      "title": "Rollarena’s 70th anniversary fundraiser",
+      "date_label": "February 18, 2024",
+      "status": "promoted",
+      "statement": "Public announcement establishes scheduled guest appearance, not completion.",
+      "evidence_ids": [
+        "evidence-entry-rollarena-s-70th-anniversary-fundraiser",
+        "evidence-2024-announcement"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-rollarena-s-70th-anniversary-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-moody-night-market",
+      "kind": "timeline",
+      "title": "Moody Night Market",
+      "date_label": "August 2024",
+      "status": "archive_reported",
+      "statement": "Existing archive describes DJ and sound service; source review pending.",
+      "evidence_ids": [
+        "evidence-entry-moody-night-market"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#entry-moody-night-market",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-navy-chief-khaki-ball",
+      "kind": "timeline",
+      "title": "Navy Chief Khaki Ball",
+      "date_label": "September 19, 2026",
+      "status": "reported",
+      "statement": "Existing archive cites organizer review describing performance and services.",
+      "evidence_ids": [
+        "evidence-entry-navy-chief-khaki-ball"
+      ],
+      "identity_ids": [],
+      "source_path": "index.html#khaki-ball",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-soft-agenda-debuts-at-soi-705",
+      "kind": "timeline",
+      "title": "Soft Agenda debuts at Soi 705",
+      "date_label": "November 13, 2026",
+      "status": "supported",
+      "statement": "Flyer and owner account support debut; preserve role and date.",
+      "evidence_ids": [
+        "evidence-entry-soft-agenda-debuts-at-soi-705"
+      ],
+      "identity_ids": [
+        "identity-soft-agenda"
+      ],
+      "source_path": "index.html#soft-agenda",
+      "visibility": "public"
+    },
+    {
+      "id": "entry-soft-agenda-releases",
+      "kind": "timeline",
+      "title": "Soft Agenda releases",
+      "date_label": "November–December 2026",
+      "status": "documented",
+      "statement": "Release records document music publication; exact platform dates may vary.",
+      "evidence_ids": [
+        "evidence-entry-soft-agenda-releases"
+      ],
+      "identity_ids": [
+        "identity-soft-agenda"
+      ],
+      "source_path": "index.html#soft-agenda-releases",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-bella-fiori-gardens",
+      "kind": "venue_association",
+      "title": "Bella Fiori Gardens",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio",
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-bella-fiori-gardens"
+      ],
+      "source_path": "venues.html#venue-bella-fiori-gardens",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-blank-slate",
+      "kind": "venue_association",
+      "title": "Blank Slate",
+      "date_label": null,
+      "location": "Benton City, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-blank-slate"
+      ],
+      "source_path": "venues.html#venue-blank-slate",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-broken-antler-winery",
+      "kind": "venue_association",
+      "title": "Broken Antler Winery",
+      "date_label": null,
+      "location": "West Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-broken-antler-winery"
+      ],
+      "source_path": "venues.html#venue-broken-antler-winery",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-club-metropoly",
+      "kind": "venue_association",
+      "title": "Club Metropoly",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-club-metropoly"
+      ],
+      "source_path": "venues.html#venue-club-metropoly",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-courtyard-by-marriott",
+      "kind": "venue_association",
+      "title": "Courtyard by Marriott",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-courtyard-by-marriott"
+      ],
+      "source_path": "venues.html#venue-courtyard-by-marriott",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-hapo-center",
+      "kind": "venue_association",
+      "title": "HAPO Center",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-hapo-center"
+      ],
+      "source_path": "venues.html#venue-hapo-center",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-holiday-inn-on-the-river",
+      "kind": "venue_association",
+      "title": "Holiday Inn on the River",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-holiday-inn-on-the-river"
+      ],
+      "source_path": "venues.html#venue-holiday-inn-on-the-river",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-jokers-nightclub",
+      "kind": "venue_association",
+      "title": "Jokers Nightclub",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse",
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-jokers-nightclub"
+      ],
+      "source_path": "venues.html#venue-jokers-nightclub",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-knights-of-columbus",
+      "kind": "venue_association",
+      "title": "Knights of Columbus",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-knights-of-columbus"
+      ],
+      "source_path": "venues.html#venue-knights-of-columbus",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-lions-gate-chapel",
+      "kind": "venue_association",
+      "title": "Lions Gate Chapel",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-lions-gate-chapel"
+      ],
+      "source_path": "venues.html#lions-gate-chapel",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-mckinley-springs",
+      "kind": "venue_association",
+      "title": "McKinley Springs",
+      "date_label": null,
+      "location": "Prosser, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-mckinley-springs"
+      ],
+      "source_path": "venues.html#venue-mckinley-springs",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-moose-lodge",
+      "kind": "venue_association",
+      "title": "Moose Lodge",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-moose-lodge"
+      ],
+      "source_path": "venues.html#venue-moose-lodge",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-powerup-arcade",
+      "kind": "venue_association",
+      "title": "PowerUp Arcade",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy",
+        "identity-dj-brandon-a",
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-powerup-arcade"
+      ],
+      "source_path": "venues.html#powerup-arcade",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-promise-gardens",
+      "kind": "venue_association",
+      "title": "Promise Gardens",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-promise-gardens"
+      ],
+      "source_path": "venues.html#venue-promise-gardens",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-reach-museum",
+      "kind": "venue_association",
+      "title": "REACH Museum",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-reach-museum"
+      ],
+      "source_path": "venues.html#venue-reach-museum",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-red-lion-columbia-center",
+      "kind": "venue_association",
+      "title": "Red Lion Columbia Center",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-red-lion-columbia-center"
+      ],
+      "source_path": "venues.html#venue-red-lion-columbia-center",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-red-lion-richland",
+      "kind": "venue_association",
+      "title": "Red Lion Richland",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-red-lion-richland"
+      ],
+      "source_path": "venues.html#venue-red-lion-richland",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-rollarena",
+      "kind": "venue_association",
+      "title": "Rollarena",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a",
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-rollarena"
+      ],
+      "source_path": "venues.html#rollarena",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-shilo-inn",
+      "kind": "venue_association",
+      "title": "Shilo Inn",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-venue-shilo-inn"
+      ],
+      "source_path": "venues.html#venue-shilo-inn",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-soi-705",
+      "kind": "venue_association",
+      "title": "Soi 705",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-soft-agenda"
+      ],
+      "evidence_ids": [
+        "evidence-venue-soi-705"
+      ],
+      "source_path": "venues.html#soi-705",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-stone-ridge-event-center",
+      "kind": "venue_association",
+      "title": "Stone Ridge Event Center",
+      "date_label": null,
+      "location": "Pasco area, WA",
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio",
+        "identity-dj-brandon-a",
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-stone-ridge-event-center"
+      ],
+      "source_path": "venues.html#venue-stone-ridge-event-center",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-tagaris-winery",
+      "kind": "venue_association",
+      "title": "Tagaris Winery",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-tagaris-winery"
+      ],
+      "source_path": "venues.html#venue-tagaris-winery",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-terra-blanca-winery",
+      "kind": "venue_association",
+      "title": "Terra Blanca Winery",
+      "date_label": null,
+      "location": "Benton City, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-terra-blanca-winery"
+      ],
+      "source_path": "venues.html#venue-terra-blanca-winery",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-red-room-lounge",
+      "kind": "venue_association",
+      "title": "The Red Room Lounge",
+      "date_label": null,
+      "location": "Spokane, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-red-room-lounge"
+      ],
+      "source_path": "venues.html#red-room-lounge-spokane",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-tin-hat",
+      "kind": "venue_association",
+      "title": "The Tin Hat",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-tin-hat"
+      ],
+      "source_path": "venues.html#venue-the-tin-hat",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-willow",
+      "kind": "venue_association",
+      "title": "The Willow",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-willow"
+      ],
+      "source_path": "venues.html#venue-the-willow",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-three-rivers-convention-center",
+      "kind": "venue_association",
+      "title": "Three Rivers Convention Center",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-three-rivers-convention-center"
+      ],
+      "source_path": "venues.html#venue-three-rivers-convention-center",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-uptown-theatre",
+      "kind": "venue_association",
+      "title": "Uptown Theatre",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-events",
+        "identity-kinda-spicy",
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-uptown-theatre"
+      ],
+      "source_path": "venues.html#uptown-theatre",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-word-of-faith-center",
+      "kind": "venue_association",
+      "title": "Word of Faith Center",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-word-of-faith-center"
+      ],
+      "source_path": "venues.html#venue-word-of-faith-center",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-vision-venue",
+      "kind": "venue_association",
+      "title": "Vision Venue",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-vision-venue"
+      ],
+      "source_path": "venues.html#venue-vision-venue",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-dugout-badger-mountain",
+      "kind": "venue_association",
+      "title": "The Dugout · Badger Mountain",
+      "date_label": null,
+      "location": "Tri-Cities, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-heat"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-dugout-badger-mountain"
+      ],
+      "source_path": "venues.html#venue-the-dugout-badger-mountain",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-dugout-pasco",
+      "kind": "venue_association",
+      "title": "The Dugout · Pasco",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-dugout-pasco"
+      ],
+      "source_path": "venues.html#venue-the-dugout-pasco",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-dugout-richland",
+      "kind": "venue_association",
+      "title": "The Dugout · Richland",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-heat",
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-dugout-richland"
+      ],
+      "source_path": "venues.html#venue-the-dugout-richland",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-dugout-southridge",
+      "kind": "venue_association",
+      "title": "The Dugout · Southridge",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-dugout-southridge"
+      ],
+      "source_path": "venues.html#venue-the-dugout-southridge",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-underground-taphouse",
+      "kind": "venue_association",
+      "title": "Underground Taphouse",
+      "date_label": null,
+      "location": "Tri-Cities, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-underground-taphouse"
+      ],
+      "source_path": "venues.html#venue-underground-taphouse",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-ray-s-golden-lion",
+      "kind": "venue_association",
+      "title": "Ray’s Golden Lion",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-ray-s-golden-lion"
+      ],
+      "source_path": "venues.html#rays-golden-lion",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-pub",
+      "kind": "venue_association",
+      "title": "The Pub",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a",
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-pub"
+      ],
+      "source_path": "venues.html#the-pub",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-uncle-sam-s-saloon",
+      "kind": "venue_association",
+      "title": "Uncle Sam’s Saloon",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-uncle-sam-s-saloon"
+      ],
+      "source_path": "venues.html#venue-uncle-sam-s-saloon",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-carlton-farms",
+      "kind": "venue_association",
+      "title": "Carlton Farms",
+      "date_label": null,
+      "location": "Lake Stevens, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-carlton-farms"
+      ],
+      "source_path": "venues.html#venue-carlton-farms",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-emerald-queen-casino",
+      "kind": "venue_association",
+      "title": "Emerald Queen Casino",
+      "date_label": null,
+      "location": "Tacoma, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-emerald-queen-casino"
+      ],
+      "source_path": "venues.html#venue-emerald-queen-casino",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-finch-arboretum",
+      "kind": "venue_association",
+      "title": "Finch Arboretum",
+      "date_label": null,
+      "location": "Spokane, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-finch-arboretum"
+      ],
+      "source_path": "venues.html#venue-finch-arboretum",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-genesis-farm-garden",
+      "kind": "venue_association",
+      "title": "Genesis Farm & Garden",
+      "date_label": null,
+      "location": "Enumclaw, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-genesis-farm-garden"
+      ],
+      "source_path": "venues.html#venue-genesis-farm-garden",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-green-river-college",
+      "kind": "venue_association",
+      "title": "Green River College",
+      "date_label": null,
+      "location": "Auburn, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-green-river-college"
+      ],
+      "source_path": "venues.html#venue-green-river-college",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-terra-valley-farms",
+      "kind": "venue_association",
+      "title": "Terra Valley Farms",
+      "date_label": null,
+      "location": "Monroe, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-terra-valley-farms"
+      ],
+      "source_path": "venues.html#venue-terra-valley-farms",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-gorge-amphitheatre",
+      "kind": "venue_association",
+      "title": "The Gorge Amphitheatre",
+      "date_label": null,
+      "location": "George, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-the-gorge-amphitheatre"
+      ],
+      "source_path": "venues.html#venue-the-gorge-amphitheatre",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-wamu-theater",
+      "kind": "venue_association",
+      "title": "WaMu Theater",
+      "date_label": null,
+      "location": "Seattle, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-wamu-theater"
+      ],
+      "source_path": "venues.html#venue-wamu-theater",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-wine-valley-golf-club",
+      "kind": "venue_association",
+      "title": "Wine Valley Golf Club",
+      "date_label": null,
+      "location": "Walla Walla, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-wine-valley-golf-club"
+      ],
+      "source_path": "venues.html#venue-wine-valley-golf-club",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-good-shepherd-talent-show",
+      "kind": "venue_association",
+      "title": "Good Shepherd Talent Show",
+      "date_label": null,
+      "location": "Hermiston, OR · Venue name pending",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-good-shepherd-talent-show"
+      ],
+      "source_path": "venues.html#venue-good-shepherd-talent-show",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-scholls-valley-lodge",
+      "kind": "venue_association",
+      "title": "Scholls Valley Lodge",
+      "date_label": null,
+      "location": "Hillsboro area, OR",
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-scholls-valley-lodge"
+      ],
+      "source_path": "venues.html#venue-scholls-valley-lodge",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-holy-spirit-catholic-church",
+      "kind": "venue_association",
+      "title": "Holy Spirit Catholic Church",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-boogie-maximus"
+      ],
+      "evidence_ids": [
+        "evidence-venue-holy-spirit-catholic-church"
+      ],
+      "source_path": "venues.html#venue-holy-spirit-catholic-church",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-atomic-bowl",
+      "kind": "venue_association",
+      "title": "Atomic Bowl",
+      "date_label": null,
+      "location": "Tri-Cities, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-boogie-maximus"
+      ],
+      "evidence_ids": [
+        "evidence-venue-atomic-bowl"
+      ],
+      "source_path": "venues.html#venue-atomic-bowl",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-zinful-panini",
+      "kind": "venue_or_event_lead",
+      "title": "Zinful Panini",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-zinful-panini"
+      ],
+      "source_path": "venues.html#venue-zinful-panini",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-stage-54",
+      "kind": "venue_association",
+      "title": "Stage 54",
+      "date_label": null,
+      "location": "Spokane, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-stage-54"
+      ],
+      "source_path": "venues.html#venue-stage-54",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-wsu-tri-cities",
+      "kind": "venue_association",
+      "title": "WSU Tri-Cities",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse",
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-wsu-tri-cities"
+      ],
+      "source_path": "venues.html#venue-wsu-tri-cities",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-richland-public-library",
+      "kind": "venue_association",
+      "title": "Richland Public Library",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-richland-public-library"
+      ],
+      "source_path": "venues.html#venue-richland-public-library",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-shooters-sports-bar",
+      "kind": "venue_or_event_lead",
+      "title": "Shooters Sports Bar",
+      "date_label": null,
+      "location": "City open",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-shooters-sports-bar"
+      ],
+      "source_path": "venues.html#venue-shooters-sports-bar",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-burns-tavern",
+      "kind": "venue_association",
+      "title": "Burns Tavern",
+      "date_label": null,
+      "location": "Prosser, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-burns-tavern"
+      ],
+      "source_path": "venues.html#venue-burns-tavern",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-red-room",
+      "kind": "venue_association",
+      "title": "The Red Room",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-red-room"
+      ],
+      "source_path": "venues.html#venue-the-red-room",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-roxy-wine-bar",
+      "kind": "venue_or_event_lead",
+      "title": "Roxy Wine Bar",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-roxy-wine-bar"
+      ],
+      "source_path": "venues.html#venue-roxy-wine-bar",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-hop",
+      "kind": "venue_association",
+      "title": "The Hop",
+      "date_label": null,
+      "location": "Spokane, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-hop"
+      ],
+      "source_path": "venues.html#venue-the-hop",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-veritas",
+      "kind": "venue_or_event_lead",
+      "title": "Veritas",
+      "date_label": null,
+      "location": "City open",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-veritas"
+      ],
+      "source_path": "venues.html#venue-veritas",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-tropicana",
+      "kind": "venue_or_event_lead",
+      "title": "Tropicana",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-tropicana"
+      ],
+      "source_path": "venues.html#venue-tropicana",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-our-lady-of-fatima-catholic-church",
+      "kind": "venue_association",
+      "title": "Our Lady of Fatima Catholic Church",
+      "date_label": null,
+      "location": "Moses Lake, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-our-lady-of-fatima-catholic-church"
+      ],
+      "source_path": "venues.html#venue-our-lady-of-fatima-catholic-church",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-christ-the-king-school",
+      "kind": "venue_association",
+      "title": "Christ the King School",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-christ-the-king-school"
+      ],
+      "source_path": "venues.html#venue-christ-the-king-school",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-west-richland-family-dental",
+      "kind": "venue_association",
+      "title": "West Richland Family Dental",
+      "date_label": null,
+      "location": "West Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-west-richland-family-dental"
+      ],
+      "source_path": "venues.html#venue-west-richland-family-dental",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-st-joseph-s-school",
+      "kind": "venue_or_event_lead",
+      "title": "St. Joseph’s School",
+      "date_label": null,
+      "location": "City open",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-st-joseph-s-school"
+      ],
+      "source_path": "venues.html#venue-st-joseph-s-school",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-sunset-view",
+      "kind": "venue_association",
+      "title": "Sunset View",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-sunset-view"
+      ],
+      "source_path": "venues.html#venue-sunset-view",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-establishment-323",
+      "kind": "venue_association",
+      "title": "Establishment 323",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio",
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-establishment-323"
+      ],
+      "source_path": "venues.html#venue-establishment-323",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-bangkok-thai",
+      "kind": "venue_or_event_lead",
+      "title": "Bangkok Thai",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-bangkok-thai"
+      ],
+      "source_path": "venues.html#venue-bangkok-thai",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-drewboy-gallery",
+      "kind": "venue_association",
+      "title": "Drewboy Gallery",
+      "date_label": null,
+      "location": "Tri-Cities, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-drewboy-gallery"
+      ],
+      "source_path": "venues.html#venue-drewboy-gallery",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-red-mountain-kitchen",
+      "kind": "venue_association",
+      "title": "Red Mountain Kitchen",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio",
+        "identity-bonsai-events"
+      ],
+      "evidence_ids": [
+        "evidence-venue-red-mountain-kitchen"
+      ],
+      "source_path": "venues.html#venue-red-mountain-kitchen",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-tacos-y-mariscos-el-tequilas",
+      "kind": "venue_association",
+      "title": "Tacos y Mariscos El Tequilas",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-events",
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-tacos-y-mariscos-el-tequilas"
+      ],
+      "source_path": "venues.html#el-tequilas",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-box-house-underground",
+      "kind": "venue_or_event_lead",
+      "title": "Box House / Underground",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-box-house-underground"
+      ],
+      "source_path": "venues.html#venue-box-house-underground",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-fairchild-cinemas",
+      "kind": "venue_or_event_lead",
+      "title": "Fairchild Cinemas",
+      "date_label": null,
+      "location": "Branch open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-fairchild-cinemas"
+      ],
+      "source_path": "venues.html#venue-fairchild-cinemas",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-emerald-of-siam",
+      "kind": "venue_association",
+      "title": "Emerald of Siam",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-emerald-of-siam"
+      ],
+      "source_path": "venues.html#emerald-of-siam",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-take-a-break",
+      "kind": "venue_association",
+      "title": "Take A Break",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-take-a-break"
+      ],
+      "source_path": "venues.html#venue-take-a-break",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-dunes",
+      "kind": "venue_association",
+      "title": "The Dunes",
+      "date_label": null,
+      "location": "Moses Lake, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-dunes"
+      ],
+      "source_path": "venues.html#venue-the-dunes",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-ricks-eatery",
+      "kind": "venue_association",
+      "title": "Ricks Eatery",
+      "date_label": null,
+      "location": "Moses Lake, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-events",
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-ricks-eatery"
+      ],
+      "source_path": "venues.html#venue-ricks-eatery",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-atomic-ale",
+      "kind": "venue_or_event_lead",
+      "title": "Atomic Ale",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-atomic-ale"
+      ],
+      "source_path": "venues.html#venue-atomic-ale",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-columbia-gardens-wine-and-artisan-village",
+      "kind": "venue_association",
+      "title": "Columbia Gardens Wine and Artisan Village",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a",
+        "identity-heat-entertainment"
+      ],
+      "evidence_ids": [
+        "evidence-venue-columbia-gardens-wine-and-artisan-village"
+      ],
+      "source_path": "venues.html#venue-columbia-gardens-wine-and-artisan-village",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-richland-high-school",
+      "kind": "venue_association",
+      "title": "Richland High School",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-richland-high-school"
+      ],
+      "source_path": "venues.html#venue-richland-high-school",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-daisy-ranch-saloon",
+      "kind": "venue_or_event_lead",
+      "title": "Daisy Ranch Saloon",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-daisy-ranch-saloon"
+      ],
+      "source_path": "venues.html#venue-daisy-ranch-saloon",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-bucketz-bar-grill",
+      "kind": "venue_association",
+      "title": "Bucketz Bar & Grill",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-bucketz-bar-grill"
+      ],
+      "source_path": "venues.html#venue-bucketz-bar-grill",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-delta-high-school",
+      "kind": "venue_or_event_lead",
+      "title": "Delta High School",
+      "date_label": null,
+      "location": "City open",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-delta-high-school"
+      ],
+      "source_path": "venues.html#venue-delta-high-school",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-proof",
+      "kind": "venue_or_event_lead",
+      "title": "Proof",
+      "date_label": null,
+      "location": "Tri-Cities, WA · Exact location open",
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-proof"
+      ],
+      "source_path": "venues.html#proof",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-juice-box",
+      "kind": "venue_or_event_lead",
+      "title": "The Juice Box",
+      "date_label": null,
+      "location": "Tri-Cities, WA · Exact location open",
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-the-juice-box"
+      ],
+      "source_path": "venues.html#the-juice-box",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-hideout",
+      "kind": "venue_association",
+      "title": "The Hideout",
+      "date_label": null,
+      "location": "Kennewick, WA",
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-hideout"
+      ],
+      "source_path": "venues.html#venue-the-hideout",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-gnarly-lot",
+      "kind": "venue_association",
+      "title": "The Gnarly Lot",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-gnarly-lot"
+      ],
+      "source_path": "venues.html#venue-the-gnarly-lot",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-anthology",
+      "kind": "venue_association",
+      "title": "Anthology",
+      "date_label": null,
+      "location": "Richland, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-anthology"
+      ],
+      "source_path": "venues.html#venue-anthology",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-st-patrick-s-school-gym",
+      "kind": "venue_association",
+      "title": "St. Patrick’s School gym",
+      "date_label": null,
+      "location": "Pasco, WA",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-st-patrick-s-school-gym"
+      ],
+      "source_path": "venues.html#venue-st-patrick-s-school-gym",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-roscoe-s-coffee",
+      "kind": "venue_or_event_lead",
+      "title": "Roscoe’s Coffee",
+      "date_label": null,
+      "location": "City open",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-roscoe-s-coffee"
+      ],
+      "source_path": "venues.html#venue-roscoe-s-coffee",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-crave-1-0",
+      "kind": "venue_or_event_lead",
+      "title": "CRAVE 1.0",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-boogie-maximus"
+      ],
+      "evidence_ids": [
+        "evidence-venue-crave-1-0"
+      ],
+      "source_path": "venues.html#venue-crave-1-0",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-early-private-gigs",
+      "kind": "venue_or_event_lead",
+      "title": "Early private gigs",
+      "date_label": null,
+      "location": null,
+      "status": "recollection",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-boogie-maximus",
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-early-private-gigs"
+      ],
+      "source_path": "venues.html#venue-early-private-gigs",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-sandstorm-ii",
+      "kind": "venue_or_event_lead",
+      "title": "Sandstorm II",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-sandstorm-ii"
+      ],
+      "source_path": "venues.html#venue-sandstorm-ii",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-house-of-bounce-open-deck-fridays",
+      "kind": "venue_or_event_lead",
+      "title": "House of Bounce / Open Deck Fridays",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-house-of-bounce-open-deck-fridays"
+      ],
+      "source_path": "venues.html#venue-house-of-bounce-open-deck-fridays",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-winter-wasteland",
+      "kind": "venue_or_event_lead",
+      "title": "Winter Wasteland",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-winter-wasteland"
+      ],
+      "source_path": "venues.html#venue-winter-wasteland",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-early-shows-and-residencies",
+      "kind": "venue_or_event_lead",
+      "title": "Early shows and residencies",
+      "date_label": null,
+      "location": null,
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-bouncehouse"
+      ],
+      "evidence_ids": [
+        "evidence-venue-early-shows-and-residencies"
+      ],
+      "source_path": "venues.html#venue-early-shows-and-residencies",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-school-homecoming",
+      "kind": "venue_or_event_lead",
+      "title": "School homecoming",
+      "date_label": null,
+      "location": null,
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [],
+      "evidence_ids": [
+        "evidence-venue-school-homecoming"
+      ],
+      "source_path": "venues.html#venue-school-homecoming",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-mid-columbia-ballet-garden-party",
+      "kind": "venue_or_event_lead",
+      "title": "Mid-Columbia Ballet Garden Party",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-mid-columbia-ballet-garden-party"
+      ],
+      "source_path": "venues.html#venue-mid-columbia-ballet-garden-party",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-tri-cities-pride",
+      "kind": "venue_or_event_lead",
+      "title": "Tri-Cities Pride",
+      "date_label": null,
+      "location": null,
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-tri-cities-pride"
+      ],
+      "source_path": "venues.html#venue-tri-cities-pride",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-radcon",
+      "kind": "venue_or_event_lead",
+      "title": "RadCon",
+      "date_label": null,
+      "location": null,
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio"
+      ],
+      "evidence_ids": [
+        "evidence-venue-radcon"
+      ],
+      "source_path": "venues.html#venue-radcon",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-hermiston-private-events",
+      "kind": "venue_or_event_lead",
+      "title": "Hermiston private events",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio",
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-hermiston-private-events"
+      ],
+      "source_path": "venues.html#venue-hermiston-private-events",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-after-dark-studio-afterparty",
+      "kind": "venue_or_event_lead",
+      "title": "After Dark studio afterparty",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-after-dark-studio-afterparty"
+      ],
+      "source_path": "venues.html#venue-after-dark-studio-afterparty",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-nightlife-industry-party",
+      "kind": "venue_or_event_lead",
+      "title": "Nightlife Industry Party",
+      "date_label": null,
+      "location": null,
+      "status": "mixed",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-kinda-spicy"
+      ],
+      "evidence_ids": [
+        "evidence-venue-nightlife-industry-party"
+      ],
+      "source_path": "venues.html#venue-nightlife-industry-party",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-children-s-museum-fundraiser",
+      "kind": "venue_or_event_lead",
+      "title": "Children’s museum fundraiser",
+      "date_label": null,
+      "location": null,
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-children-s-museum-fundraiser"
+      ],
+      "source_path": "venues.html#venue-children-s-museum-fundraiser",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-private-wedding-and-farm-locations",
+      "kind": "venue_or_event_lead",
+      "title": "Private wedding and farm locations",
+      "date_label": null,
+      "location": null,
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-dj-brandon-love"
+      ],
+      "evidence_ids": [
+        "evidence-venue-private-wedding-and-farm-locations"
+      ],
+      "source_path": "venues.html#venue-private-wedding-and-farm-locations",
+      "visibility": "public"
+    },
+    {
+      "id": "venue-the-insiders-club",
+      "kind": "venue_or_event_lead",
+      "title": "The Insiders Club",
+      "date_label": null,
+      "location": "City to be matched",
+      "status": "archive_reported",
+      "statement": "Existing index association; see original entry for roles and evidence limits.",
+      "identity_ids": [
+        "identity-bonsai-audio",
+        "identity-dj-brandon-a"
+      ],
+      "evidence_ids": [
+        "evidence-venue-the-insiders-club"
+      ],
+      "source_path": "venues.html#venue-the-insiders-club",
+      "visibility": "public"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence-entry-three-rivers-convention-center",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-three-rivers-convention-center",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-boogie-maximus-dj-bouncehouse-and-mixed-media-services",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-boogie-maximus-dj-bouncehouse-and-mixed-media-services",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-metropolis",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-metropolis",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-bouncehouse-remixes",
+      "kind": "archive_summary",
+      "source_path": "index.html#bouncehouse-remixes",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-bonsai-audio-begins",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-bonsai-audio-begins",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-weddings-school-dances-and-a-car-show",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-weddings-school-dances-and-a-car-show",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-local-engagements-and-business-coverage",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-local-engagements-and-business-coverage",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-the-bonsai-audio-team",
+      "kind": "archive_summary",
+      "source_path": "index.html#bonsai-audio-team",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-radioactive-at-the-uptown-theatre",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-radioactive-at-the-uptown-theatre",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-cauldron",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-cauldron",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-crystallize",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-crystallize",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-working-with-local-event-collaborators",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-working-with-local-event-collaborators",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-entombed-an-edm-revenge",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-entombed-an-edm-revenge",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-interstellar-an-edm-odyssey",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-interstellar-an-edm-odyssey",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-nukid",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-nukid",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-tri-cities-influencer-podcast",
+      "kind": "archive_summary",
+      "source_path": "index.html#podcast-production",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-ignition",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-ignition",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-extinction",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-extinction",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-special-olympics-washington",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-special-olympics-washington",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-just-talk-to-jonas",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-just-talk-to-jonas",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-mytri2030-community-calendar",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-mytri2030-community-calendar",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-bonsai-audio-s-pandemic-pivot",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-bonsai-audio-s-pandemic-pivot",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-bonsai-audio-on-google",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-bonsai-audio-on-google",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-kennewick-city-council-candidacy",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-kennewick-city-council-candidacy",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-kinda-spicy-save-me-tonight",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-kinda-spicy-save-me-tonight",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-kinda-spicy-show-listings",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-kinda-spicy-show-listings",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-thursday-nights-at-rollarena",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-thursday-nights-at-rollarena",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-rollarena-s-70th-anniversary-fundraiser",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-rollarena-s-70th-anniversary-fundraiser",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-moody-night-market",
+      "kind": "archive_summary",
+      "source_path": "index.html#entry-moody-night-market",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-navy-chief-khaki-ball",
+      "kind": "archive_summary",
+      "source_path": "index.html#khaki-ball",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-soft-agenda-debuts-at-soi-705",
+      "kind": "archive_summary",
+      "source_path": "index.html#soft-agenda",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-entry-soft-agenda-releases",
+      "kind": "archive_summary",
+      "source_path": "index.html#soft-agenda-releases",
+      "review_status": "imported_existing_public_archive",
+      "note": "A secondary archive reference; original records may be private or require reinspection."
+    },
+    {
+      "id": "evidence-venue-bella-fiori-gardens",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-bella-fiori-gardens",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-blank-slate",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-blank-slate",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-broken-antler-winery",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-broken-antler-winery",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-club-metropoly",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-club-metropoly",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-courtyard-by-marriott",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-courtyard-by-marriott",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-hapo-center",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-hapo-center",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-holiday-inn-on-the-river",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-holiday-inn-on-the-river",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-jokers-nightclub",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-jokers-nightclub",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-knights-of-columbus",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-knights-of-columbus",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-lions-gate-chapel",
+      "kind": "archive_summary",
+      "source_path": "venues.html#lions-gate-chapel",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-mckinley-springs",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-mckinley-springs",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-moose-lodge",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-moose-lodge",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-powerup-arcade",
+      "kind": "archive_summary",
+      "source_path": "venues.html#powerup-arcade",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-promise-gardens",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-promise-gardens",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-reach-museum",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-reach-museum",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-red-lion-columbia-center",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-red-lion-columbia-center",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-red-lion-richland",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-red-lion-richland",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-rollarena",
+      "kind": "archive_summary",
+      "source_path": "venues.html#rollarena",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-shilo-inn",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-shilo-inn",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-soi-705",
+      "kind": "archive_summary",
+      "source_path": "venues.html#soi-705",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-stone-ridge-event-center",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-stone-ridge-event-center",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-tagaris-winery",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-tagaris-winery",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-terra-blanca-winery",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-terra-blanca-winery",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-red-room-lounge",
+      "kind": "archive_summary",
+      "source_path": "venues.html#red-room-lounge-spokane",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-tin-hat",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-tin-hat",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-willow",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-willow",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-three-rivers-convention-center",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-three-rivers-convention-center",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-uptown-theatre",
+      "kind": "archive_summary",
+      "source_path": "venues.html#uptown-theatre",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-word-of-faith-center",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-word-of-faith-center",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-vision-venue",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-vision-venue",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-dugout-badger-mountain",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-dugout-badger-mountain",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-dugout-pasco",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-dugout-pasco",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-dugout-richland",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-dugout-richland",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-dugout-southridge",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-dugout-southridge",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-underground-taphouse",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-underground-taphouse",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-ray-s-golden-lion",
+      "kind": "archive_summary",
+      "source_path": "venues.html#rays-golden-lion",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-pub",
+      "kind": "archive_summary",
+      "source_path": "venues.html#the-pub",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-uncle-sam-s-saloon",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-uncle-sam-s-saloon",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-carlton-farms",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-carlton-farms",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-emerald-queen-casino",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-emerald-queen-casino",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-finch-arboretum",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-finch-arboretum",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-genesis-farm-garden",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-genesis-farm-garden",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-green-river-college",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-green-river-college",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-terra-valley-farms",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-terra-valley-farms",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-gorge-amphitheatre",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-gorge-amphitheatre",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-wamu-theater",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-wamu-theater",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-wine-valley-golf-club",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-wine-valley-golf-club",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-good-shepherd-talent-show",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-good-shepherd-talent-show",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-scholls-valley-lodge",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-scholls-valley-lodge",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-holy-spirit-catholic-church",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-holy-spirit-catholic-church",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-atomic-bowl",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-atomic-bowl",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-zinful-panini",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-zinful-panini",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-stage-54",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-stage-54",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-wsu-tri-cities",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-wsu-tri-cities",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-richland-public-library",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-richland-public-library",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-shooters-sports-bar",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-shooters-sports-bar",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-burns-tavern",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-burns-tavern",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-red-room",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-red-room",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-roxy-wine-bar",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-roxy-wine-bar",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-hop",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-hop",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-veritas",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-veritas",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-tropicana",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-tropicana",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-our-lady-of-fatima-catholic-church",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-our-lady-of-fatima-catholic-church",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-christ-the-king-school",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-christ-the-king-school",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-west-richland-family-dental",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-west-richland-family-dental",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-st-joseph-s-school",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-st-joseph-s-school",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-sunset-view",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-sunset-view",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-establishment-323",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-establishment-323",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-bangkok-thai",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-bangkok-thai",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-drewboy-gallery",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-drewboy-gallery",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-red-mountain-kitchen",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-red-mountain-kitchen",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-tacos-y-mariscos-el-tequilas",
+      "kind": "archive_summary",
+      "source_path": "venues.html#el-tequilas",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-box-house-underground",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-box-house-underground",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-fairchild-cinemas",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-fairchild-cinemas",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-emerald-of-siam",
+      "kind": "archive_summary",
+      "source_path": "venues.html#emerald-of-siam",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-take-a-break",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-take-a-break",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-dunes",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-dunes",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-ricks-eatery",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-ricks-eatery",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-atomic-ale",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-atomic-ale",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-columbia-gardens-wine-and-artisan-village",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-columbia-gardens-wine-and-artisan-village",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-richland-high-school",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-richland-high-school",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-daisy-ranch-saloon",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-daisy-ranch-saloon",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-bucketz-bar-grill",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-bucketz-bar-grill",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-delta-high-school",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-delta-high-school",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-proof",
+      "kind": "archive_summary",
+      "source_path": "venues.html#proof",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-juice-box",
+      "kind": "archive_summary",
+      "source_path": "venues.html#the-juice-box",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-hideout",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-hideout",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-gnarly-lot",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-gnarly-lot",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-anthology",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-anthology",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-st-patrick-s-school-gym",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-st-patrick-s-school-gym",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-roscoe-s-coffee",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-roscoe-s-coffee",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-crave-1-0",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-crave-1-0",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-early-private-gigs",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-early-private-gigs",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-sandstorm-ii",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-sandstorm-ii",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-house-of-bounce-open-deck-fridays",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-house-of-bounce-open-deck-fridays",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-winter-wasteland",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-winter-wasteland",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-early-shows-and-residencies",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-early-shows-and-residencies",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-school-homecoming",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-school-homecoming",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-mid-columbia-ballet-garden-party",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-mid-columbia-ballet-garden-party",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-tri-cities-pride",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-tri-cities-pride",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-radcon",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-radcon",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-hermiston-private-events",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-hermiston-private-events",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-after-dark-studio-afterparty",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-after-dark-studio-afterparty",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-nightlife-industry-party",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-nightlife-industry-party",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-children-s-museum-fundraiser",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-children-s-museum-fundraiser",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-private-wedding-and-farm-locations",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-private-wedding-and-farm-locations",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-venue-the-insiders-club",
+      "kind": "archive_summary",
+      "source_path": "venues.html#venue-the-insiders-club",
+      "review_status": "imported_existing_public_archive",
+      "note": "Venue association, not a count of completed engagements."
+    },
+    {
+      "id": "evidence-2021-business-profile",
+      "kind": "independent_reporting",
+      "url": "https://www.tricitiesbusinessnews.com/articles/3191",
+      "note": "Documents owner/business and pivot; reported volumes not audited.",
+      "review_status": "retrieved_2026-12-10",
+      "discovered_by": "Grok; also present in prior archive"
+    },
+    {
+      "id": "evidence-2018-business-profile",
+      "kind": "independent_reporting",
+      "url": "https://www.tricitiesbusinessnews.com/articles/1309",
+      "note": "2018 business profile; supports reported team context.",
+      "review_status": "existing_public_reference",
+      "discovered_by": "prior archive research"
+    },
+    {
+      "id": "evidence-2024-announcement",
+      "kind": "independent_announcement",
+      "url": "https://www.tricitiesbusinessnews.com/articles/4991-business-briefs-february-2024",
+      "note": "Announcement does not establish event completion.",
+      "review_status": "existing_public_reference",
+      "discovered_by": "prior archive research"
+    },
+    {
+      "id": "evidence-metropolis-flyer",
+      "kind": "promotional_artifact",
+      "url": "../assets/metropolis-flyer.webp",
+      "note": "Flyer supports scheduled date, venue and billed lineup, not attendance.",
+      "review_status": "existing_public_reference",
+      "discovered_by": "prior archive research"
+    },
+    {
+      "id": "evidence-metropolis-teaser",
+      "kind": "first_party_media",
+      "url": "https://www.youtube.com/watch?v=Q3Te0k_RX6I",
+      "note": "Existing project page identifies the promotional teaser.",
+      "review_status": "existing_public_reference",
+      "discovered_by": "prior archive research"
+    },
+    {
+      "id": "evidence-interstellar-project",
+      "kind": "archive_evidence_summary",
+      "url": "../projects/interstellar.html",
+      "note": "Archive documents an aftermovie and poster; specific roles separately constrained.",
+      "review_status": "existing_public_reference",
+      "discovered_by": "prior archive research"
+    }
+  ],
+  "limitations": "Initial migration of public archive summaries, not an independently audited inventory. Venue associations can describe bookings, billing, recollections, productions or multiple events. Private original records are withheld. No invented confidence percentages."
+}
