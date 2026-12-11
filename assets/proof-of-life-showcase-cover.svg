@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Proof of Life — a living creative career archive</title><desc id="desc">Brandon Andersen's digital preservation project, connecting 17 years of professional records and 11 creative identities.</desc>
+<rect width="1600" height="900" fill="#101714"/>
+<rect x="48" y="48" width="1504" height="804" rx="22" fill="none" stroke="#465249" stroke-width="2"/>
+<path d="M100 144H1500 M100 775H1500" stroke="#465249" stroke-width="2"/>
+<text x="100" y="116" fill="#e1c796" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4">PROOF OF LIFE</text>
+<text x="1500" y="116" text-anchor="end" fill="#c8c9bb" font-family="Arial,sans-serif" font-size="20" letter-spacing="2">A LIVING DIGITAL ARCHIVE</text>
+<text x="96" y="254" fill="#f3eadd" font-family="Georgia,serif" font-size="105" font-weight="700">Proof of Life</text>
+<text x="102" y="316" fill="#e1c796" font-family="Arial,sans-serif" font-size="31">Reconstructing a creative career</text>
+<text x="102" y="359" fill="#e1c796" font-family="Arial,sans-serif" font-size="31">from fragmented digital history.</text>
+<g transform="translate(103 425)" font-family="Arial,sans-serif">
+<rect width="437" height="156" rx="12" fill="#1b2922" stroke="#465249"/>
+<text x="25" y="67" fill="#e1c796" font-size="53" font-family="Georgia,serif" font-weight="700">226</text><text x="25" y="108" fill="#f3eadd" font-size="22" font-weight="700">Indexed records</text><text x="25" y="137" fill="#c8c9bb" font-size="17">Timeline, venue &amp; engagement records</text>
+<rect x="465" width="437" height="156" rx="12" fill="#1b2922" stroke="#465249"/>
+<text x="490" y="67" fill="#e1c796" font-size="53" font-family="Georgia,serif" font-weight="700">229</text><text x="490" y="108" fill="#f3eadd" font-size="22" font-weight="700">Supporting records</text><text x="490" y="137" fill="#c8c9bb" font-size="17">Evidence with provenance</text>
+<rect x="930" width="437" height="156" rx="12" fill="#1b2922" stroke="#465249"/>
+<text x="955" y="67" fill="#e1c796" font-size="53" font-family="Georgia,serif" font-weight="700">11</text><text x="955" y="108" fill="#f3eadd" font-size="22" font-weight="700">Creative identities</text><text x="955" y="137" fill="#c8c9bb" font-size="17">Connected to one career</text></g>
+<g font-family="Arial,sans-serif" font-size="20" fill="#c8c9bb"><text x="103" y="646">2009</text><text x="1500" y="646" text-anchor="end">2026</text><path d="M170 639H1435" stroke="#e1c796" stroke-width="3"/><circle cx="170" cy="639" r="6" fill="#e1c796"/><circle cx="1435" cy="639" r="6" fill="#e1c796"/><text x="800" y="704" text-anchor="middle" fill="#f3eadd" font-size="24">Discover  ·  Reconcile  ·  Verify  ·  Preserve</text></g>
+<text x="103" y="821" fill="#e1c796" font-family="Arial,sans-serif" font-size="20" font-weight="700">BRANDON ANDERSEN</text><text x="1500" y="821" text-anchor="end" fill="#c8c9bb" font-family="Arial,sans-serif" font-size="18">RESEARCH SNAPSHOT · DECEMBER 10, 2026</text>
+</svg>
