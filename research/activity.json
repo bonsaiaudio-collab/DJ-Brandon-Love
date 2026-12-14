@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "2026-12-10-proof-of-life-archive-release",
@@ -13,6 +13,18 @@
       "source_url": "https://github.com/bonsaiaudio-collab/DJ-Brandon-Love/pull/4",
       "source_label": "Public repository change",
       "reviewed_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-proof-of-life-outlook-supplement",
+      "date": "2026-12-10",
+      "title": "Proof of Life publishes Outlook research supplement",
+      "category": "AI research",
+      "role": "Project direction and archival review",
+      "summary": "Expanded the public creative-career archive with 22 dated research records and three venue associations. The supplement documents bookings, DJ work and creative preparation with evidence labels that reflect what the sources support.",
+      "status": "documented",
+      "source_url": "https://bonsaiaudio-collab.github.io/DJ-Brandon-Love/research/historical-engagements.html#outlook-supplement",
+      "source_label": "Published Outlook research supplement",
+      "reviewed_on": "2026-12-14"
     }
   ]
 }
