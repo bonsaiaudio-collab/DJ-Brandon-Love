@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "entries": [
     {
       "id": "2026-12-10-proof-of-life-archive-release",
@@ -25,6 +25,18 @@
       "source_url": "https://bonsaiaudio-collab.github.io/DJ-Brandon-Love/research/historical-engagements.html#outlook-supplement",
       "source_label": "Published Outlook research supplement",
       "reviewed_on": "2026-12-14"
+    },
+    {
+      "id": "2026-12-15-proof-of-life-professional-archive",
+      "date": "2026-12-15",
+      "title": "Proof of Life adds professional experience and employment history",
+      "category": "AI research",
+      "role": "Archive development and publication",
+      "summary": "Expanded the public Proof of Life archive with a professional experience portfolio, a reconstructed employment chronology, and descriptions of independent applied AI projects.",
+      "status": "documented",
+      "source_url": "https://bonsaiaudio-collab.github.io/DJ-Brandon-Love/professional-experience.html",
+      "source_label": "Published professional experience portfolio",
+      "reviewed_on": "2026-12-21"
     }
   ]
 }
